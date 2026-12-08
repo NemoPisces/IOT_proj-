@@ -1,0 +1,25 @@
+{
+  "dashboard_url": "https://127.0.0.1:8443/app/dashboards#/view/hybrid-iot-soc-v1",
+  "session_ttl_ms": 28800000,
+  "session_keepalive": true,
+  "cookie_secure": true,
+  "cookie_httponly_login_verified": true,
+  "eight_hour_endurance_test": "NOT_RUN; verified effective configuration and successful fresh login",
+  "default_time_window": "now-24h to now",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "refresh_seconds": 30,
+  "native_panel_count": 13,
+  "native_saved_object_count": 14,
+  "native_error_panels": 0,
+  "actual_24h_alert_counts": {
+    "110101": 12,
+    "110190": 4,
+    "110200": 1,
+    "110170": 3
+  },
+  "offline_rule_contracts_passed": 14,
+  "selected_pytest_passed": 28,
+  "historic_documents_rewritten": false,
+  "authentication_or_tls_disabled": false,
+  "firmware_changed": false
+}

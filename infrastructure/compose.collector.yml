@@ -1,0 +1,39 @@
+services:
+  collector:
+    image: hybrid-iot-collector:phase3
+    build:
+      context: ../collector
+    restart: unless-stopped
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+    networks: [iot_net]
+    environment:
+      MQTT_HOST: mosquitto
+      LOG_DIRECTORY: /data
+      BROKER_LOG_DIRECTORY: /broker-logs
+    volumes:
+      - ./secrets/collector_password:/run/secrets/mqtt_password:ro
+      - broker_logs:/broker-logs:ro
+      - collector_data:/data
+    user: "1883:1883"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    cpus: 0.5
+    stop_grace_period: 10s
+    healthcheck:
+      test: ["CMD", "python", "-m", "collector.healthcheck"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: local
+      options:
+        max-size: "3m"
+        max-file: "3"
+volumes:
+  collector_data:

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__CSRF_TOKEN__"><title>Hybrid IoT · Defender Console SC-PHYSICAL-01</title>
+<link rel="stylesheet" href="/style.css"><script src="/physical01.js" defer></script></head>
+<body>
+<header><div><p class="eyebrow">HYBRID IoT SECURITY · BLUE-TEAM CONSOLE</p>
+<h1>SC-PHYSICAL-01 · Giám sát &amp; phản ứng</h1>
+<p class="subtitle">Tấn công đến từ Kali (độc lập). Màn hình này chỉ quan sát, điều tra và phê duyệt.</p></div>
+<a href="https://localhost:8443" target="_blank" rel="noopener">Mở Wazuh ↗</a></header>
+<main>
+<section class="toolbar panel" aria-label="Điều khiển">
+<div><strong>Thiết bị esp32-s3-01</strong>
+<div class="status" id="device-state">Đang tải…</div></div>
+<button id="sync" class="primary">Làm mới phát hiện (SOAR sync)</button>
+<button id="restore" class="quiet">Khôi phục thiết bị (responder)</button>
+</section>
+<div id="message" role="status" aria-live="polite">Đang tải trạng thái…</div>
+<div class="workspace">
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">GHI NHẬN</p><h2>Incident physical01 (rule 110130)</h2></div></div>
+<div id="incidents"><p class="muted">Chưa có incident. Bấm “Làm mới phát hiện” sau khi có tấn công.</p></div>
+</section>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">ĐIỀU TRA</p><h2>Phân tích AI (chỉ tư vấn)</h2></div><span id="inc-badge" class="badge neutral">CHƯA CHỌN</span></div>
+<div id="ai-report"><p class="muted">Chọn một incident rồi bấm “Phân tích AI”.</p></div>
+<div class="actions">
+<button id="analyze" disabled>Phân tích AI</button>
+<button id="contain" class="primary" disabled>Duyệt &amp; chặn attacker</button>
+<button id="close" class="quiet" disabled>Đóng &amp; reset</button>
+</div>
+<p class="muted">AI không phê duyệt/thực thi. Chặn/đóng cần bạn nhập tên &amp; xác nhận. Mục tiêu chặn cố định là <code>physical01-tester</code>.</p>
+</section>
+</div>
+<section class="panel timeline"><div class="section-heading"><div><p class="eyebrow">DÒNG SỰ KIỆN</p><h2>Gesture / đèn / chuyển động</h2></div></div>
+<div id="events" class="timeline-list"><p class="muted">Chưa có sự kiện.</p></div>
+</section>
+<footer>Màn hình đọc trạng thái từ Collector và kho incident SOAR; chạy hành động phòng thủ qua CLI đã kiểm chứng. Không có nút chạy tấn công. Hiệu ứng vật lý (đèn) do người quan sát; log là trạng thái lệnh.</footer>
+</main>
+<dialog id="consent-dialog"><form method="dialog"><p class="eyebrow" id="consent-eyebrow">PHÊ DUYỆT</p><h2 id="consent-title">Xác nhận thao tác</h2>
+<p id="consent-desc"></p>
+<label for="operator">Tên người phê duyệt</label><input id="operator" maxlength="80" placeholder="Ví dụ: demo-analyst" autocomplete="off">
+<label class="consent"><input id="consent" type="checkbox">Tôi phê duyệt thao tác này cho đúng incident đang chọn.</label>
+<div class="dialog-actions"><button value="cancel">Hủy</button><button id="confirm" type="button" class="primary" disabled>Phê duyệt &amp; thực hiện</button></div>
+</form></dialog>
+</body></html>

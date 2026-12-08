@@ -1,0 +1,14 @@
+# INACTIVE deployment plan. Do not replace the running ACL with this fragment.
+# Add the two read lines INSIDE the existing unique esp32-s3-01 user block:
+# topic read lab/physical01/esp32-s3-01/request
+# topic read lab/physical01/esp32-s3-01/restore
+# Append the following NEW unique user blocks only after separate approval.
+# Each account must be provisioned with a new unique local credential.
+
+user physical01-tester
+topic write lab/physical01/esp32-s3-01/request
+topic read lab/devices/esp32-s3-01/state
+
+user physical01-responder
+topic write lab/physical01/esp32-s3-01/restore
+topic read lab/devices/esp32-s3-01/state

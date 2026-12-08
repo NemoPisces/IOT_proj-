@@ -1,0 +1,183 @@
+{
+  "containers": [
+    {
+      "Command": "\"/bin/ollama serve\"",
+      "CreatedAt": "2026-11-11 00:46:17 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "10f47e267732",
+      "Image": "ollama/ollama:0.40.13",
+      "Labels": "com.docker.compose.config-hash=41c2b34443f4eb982914fd0afa78f2fbe03d28dd6ce9bb199caf24389f7d71a0,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:93c1376d651a9f1579ee40cc5763852f08b204466371e4bb64bca2a1d8d08e2d,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.ai.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\ai.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure,com.docker.compose.project=hybrid-iot-ai,com.docker.compose.service=ollama,com.docker.compose.version=5.7.0,desktop.docker.io/binds/1/Source=D:/Downloadgg/hybrid-iot-security-FULL/hybrid-iot-security/evidence/local/ai/runtime/models,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/models,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/11434/tcp=127.0.0.1:11434,org.opencontainers.image.version=24.04",
+      "LocalVolumes": "1",
+      "Mounts": "/run/desktop/m\u2026,hybrid-iot-ful\u2026",
+      "Names": "hybrid-iot-ai-ollama-1",
+      "Networks": "hybrid-iot-ai_ai_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:11434->11434/tcp",
+      "RunningFor": "About a minute ago",
+      "Size": "20.5kB (virtual 5.08GB)",
+      "State": "running",
+      "Status": "Up About a minute"
+    },
+    {
+      "Command": "\"/entrypoint.sh\"",
+      "CreatedAt": "2026-11-11 00:42:22 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "ae5d6b0ad314",
+      "Image": "wazuh/wazuh-dashboard:4.14.9",
+      "Labels": "com.docker.compose.config-hash=8f2022a2da344ab7e91d9f5732513396c967723013164a1487cb5f58217d6438,com.docker.compose.container-number=1,com.docker.compose.depends_on=wazuh.indexer:service_started:false,com.docker.compose.image=sha256:0e8e7f753abd07f564cd755119979a6a2540b5270fa27a9bb10f282bc2bde350,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\siem.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local,com.docker.compose.project=hybrid-iot-siem,com.docker.compose.service=wazuh.dashboard,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.dashboard.pem,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/usr/share/wazuh-dashboard/certs/wazuh-dashboard.pem,desktop.docker.io/binds/1/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.dashboard-key.pem,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/usr/share/wazuh-dashboard/certs/wazuh-dashboard-key.pem,desktop.docker.io/binds/2/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\root-ca.pem,desktop.docker.io/binds/2/SourceKind=hostFile,desktop.docker.io/binds/2/Target=/usr/share/wazuh-dashboard/certs/root-ca.pem,desktop.docker.io/binds/3/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_dashboard\\opensearch_dashboards.yml,desktop.docker.io/binds/3/SourceKind=hostFile,desktop.docker.io/binds/3/Target=/usr/share/wazuh-dashboard/config/opensearch_dashboards.yml,desktop.docker.io/binds/4/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_dashboard\\wazuh.yml,desktop.docker.io/binds/4/SourceKind=hostFile,desktop.docker.io/binds/4/Target=/usr/share/wazuh-dashboard/data/wazuh/config/wazuh.yml,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/5601/tcp=127.0.0.1:8443",
+      "LocalVolumes": "2",
+      "Mounts": "/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026,hybrid-iot-ful\u2026",
+      "Names": "hybrid-iot-siem-wazuh.dashboard-1",
+      "Networks": "hybrid-iot-siem_siem_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "127.0.0.1:8443->5601/tcp",
+      "RunningFor": "5 minutes ago",
+      "Size": "61.4kB (virtual 1.66GB)",
+      "State": "running",
+      "Status": "Up 5 minutes"
+    },
+    {
+      "Command": "\"/init\"",
+      "CreatedAt": "2026-11-11 00:42:21 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "868249eef482",
+      "Image": "wazuh/wazuh-manager:4.14.9",
+      "Labels": "com.docker.compose.config-hash=a34a96d50df1a1d705a99a80428c447669f1869b32c47ed3f68d9c55e7117b8d,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:5ebfe77ae356e2ca79ddada11e3373179087904cadc5330b0049b26153249048,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\siem.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local,com.docker.compose.project=hybrid-iot-siem,com.docker.compose.service=wazuh.manager,com.docker.compose.version=5.7.0,desktop.docker.io/binds/1/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.manager-key.pem,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/etc/ssl/filebeat.key,desktop.docker.io/binds/10/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\evidence\\local\\phase5\\live,desktop.docker.io/binds/10/SourceKind=hostFile,desktop.docker.io/binds/10/Target=/sensor,desktop.docker.io/binds/11/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\evidence\\local\\soar,desktop.docker.io/binds/11/SourceKind=hostFile,desktop.docker.io/binds/11/Target=/soar,desktop.docker.io/binds/14/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_cluster\\wazuh_manager.conf,desktop.docker.io/binds/14/SourceKind=hostFile,desktop.docker.io/binds/14/Target=/wazuh-config-mount/etc/ossec.conf,desktop.docker.io/binds/15/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\detections\\wazuh\\hybrid_iot_rules.xml,desktop.docker.io/binds/15/SourceKind=hostFile,desktop.docker.io/binds/15/Target=/var/ossec/etc/rules/hybrid_iot_rules.xml,desktop.docker.io/binds/5/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\root-ca-manager.pem,desktop.docker.io/binds/5/SourceKind=hostFile,desktop.docker.io/binds/5/Target=/etc/ssl/root-ca.pem,desktop.docker.io/binds/8/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.manager.pem,desktop.docker.io/binds/8/SourceKind=hostFile,desktop.docker.io/binds/8/Target=/etc/ssl/filebeat.pem,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "13",
+      "Mounts": "hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026",
+      "Names": "hybrid-iot-siem-wazuh.manager-1",
+      "Networks": "hybrid-iot-siem_siem_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "1514-1516/tcp, 514/udp, 55000/tcp",
+      "RunningFor": "5 minutes ago",
+      "Size": "16MB (virtual 1.76GB)",
+      "State": "running",
+      "Status": "Up 5 minutes"
+    },
+    {
+      "Command": "\"/entrypoint.sh open\u2026\"",
+      "CreatedAt": "2026-11-11 00:42:21 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "fc605234a622",
+      "Image": "wazuh/wazuh-indexer:4.14.9",
+      "Labels": "com.docker.compose.config-hash=3c800c30abe4ad6930f121a9b3a2f83e35ca3954d20a60bbe15c18e2aa1b4741,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:9f97ab49e53c9d3bcdedfd10af59a89884554a6be1318e46d5cacc9f516f2163,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\siem.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local,com.docker.compose.project=hybrid-iot-siem,com.docker.compose.service=wazuh.indexer,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\admin-key.pem,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/usr/share/wazuh-indexer/config/certs/admin-key.pem,desktop.docker.io/binds/1/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer\\wazuh.indexer.yml,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/usr/share/wazuh-indexer/config/opensearch.yml,desktop.docker.io/binds/2/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer\\internal_users.yml,desktop.docker.io/binds/2/SourceKind=hostFile,desktop.docker.io/binds/2/Target=/usr/share/wazuh-indexer/config/opensearch-security/internal_users.yml,desktop.docker.io/binds/4/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\root-ca.pem,desktop.docker.io/binds/4/SourceKind=hostFile,desktop.docker.io/binds/4/Target=/usr/share/wazuh-indexer/config/certs/root-ca.pem,desktop.docker.io/binds/5/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.indexer-key.pem,desktop.docker.io/binds/5/SourceKind=hostFile,desktop.docker.io/binds/5/Target=/usr/share/wazuh-indexer/config/certs/wazuh.indexer.key,desktop.docker.io/binds/6/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\wazuh.indexer.pem,desktop.docker.io/binds/6/SourceKind=hostFile,desktop.docker.io/binds/6/Target=/usr/share/wazuh-indexer/config/certs/wazuh.indexer.pem,desktop.docker.io/binds/7/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\wazuh\\local\\config\\wazuh_indexer_ssl_certs\\admin.pem,desktop.docker.io/binds/7/SourceKind=hostFile,desktop.docker.io/binds/7/Target=/usr/share/wazuh-indexer/config/certs/admin.pem,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "1",
+      "Mounts": "hybrid-iot-ful\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026",
+      "Names": "hybrid-iot-siem-wazuh.indexer-1",
+      "Networks": "hybrid-iot-siem_siem_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "9200/tcp",
+      "RunningFor": "5 minutes ago",
+      "Size": "418kB (virtual 1.49GB)",
+      "State": "running",
+      "Status": "Up 5 minutes"
+    },
+    {
+      "Command": "\"/usr/bin/suricata -\u2026\"",
+      "CreatedAt": "2026-11-11 00:40:14 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "a5fa400a22c0",
+      "Image": "jasonish/suricata:8.0",
+      "Labels": "com.docker.compose.config-hash=4f9e0f6dab90a7c71169aa72b3eb392c803e9e82fa3daa309ca27ec05b884f28,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:a8277a84662969927de6bf6fd1848f64f353e47dd498d1b7d11f75b89096be1f,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.sensor.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure,com.docker.compose.project=hybrid-iot-sensor,com.docker.compose.service=suricata,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\suricata,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/config,desktop.docker.io/binds/1/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\detections\\suricata,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/rules,desktop.docker.io/binds/2/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\evidence\\local\\phase5\\live,desktop.docker.io/binds/2/SourceKind=hostFile,desktop.docker.io/binds/2/Target=/var/log/suricata,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "3",
+      "Mounts": "/run/desktop/m\u2026,/run/desktop/m\u2026,5d0053a27e56c3\u2026,e3f40273b095d5\u2026,/run/desktop/m\u2026,85b0dbc22a1f6f\u2026",
+      "Names": "hybrid-iot-sensor-suricata-1",
+      "Networks": "",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "",
+      "RunningFor": "7 minutes ago",
+      "Size": "12.3kB (virtual 447MB)",
+      "State": "running",
+      "Status": "Up 7 minutes"
+    },
+    {
+      "Command": "\"python -m collector\u2026\"",
+      "CreatedAt": "2026-11-11 00:38:12 +0700 +07",
+      "HealthStatus": "none",
+      "ID": "d77dd00c4ec6",
+      "Image": "hybrid-iot-collector:phase3",
+      "Labels": "com.docker.compose.config-hash=14701ea6fc855d4c8a5b4d47fa2e6506c633b1acfe8bae62872a5e036eecac0e,com.docker.compose.container-number=1,com.docker.compose.depends_on=mosquitto:service_healthy:false,com.docker.compose.image=sha256:fe7c4f9a1715f253bf345257e8f00bcabc0a5727c296a6efdc2407fc33f3ec66,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\docker-compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.collector.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.esp32.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\core.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure,com.docker.compose.project=hybrid-iot-security,com.docker.compose.service=command-gateway,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\gateway_password,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/run/secrets/mqtt_password,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "0",
+      "Mounts": "/run/desktop/m\u2026",
+      "Names": "hybrid-iot-security-command-gateway-1",
+      "Networks": "hybrid-iot-security_iot_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "",
+      "RunningFor": "9 minutes ago",
+      "Size": "12.3kB (virtual 154MB)",
+      "State": "running",
+      "Status": "Up 9 minutes"
+    },
+    {
+      "Command": "\"python -m collector\u2026\"",
+      "CreatedAt": "2026-11-11 00:38:12 +0700 +07",
+      "HealthStatus": "healthy",
+      "ID": "728c8ed89b31",
+      "Image": "hybrid-iot-collector:phase3",
+      "Labels": "com.docker.compose.config-hash=c3f0f46d57b183aceec7b05e181b9401fdabd4f6f98421f277c264844af0dad8,com.docker.compose.container-number=1,com.docker.compose.depends_on=mosquitto:service_healthy:false,com.docker.compose.image=sha256:fe7c4f9a1715f253bf345257e8f00bcabc0a5727c296a6efdc2407fc33f3ec66,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\docker-compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.collector.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.esp32.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\core.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure,com.docker.compose.project=hybrid-iot-security,com.docker.compose.service=collector,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\collector_password,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/run/secrets/mqtt_password,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "2",
+      "Mounts": "hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026",
+      "Names": "hybrid-iot-security-collector-1",
+      "Networks": "hybrid-iot-security_iot_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "",
+      "RunningFor": "9 minutes ago",
+      "Size": "16.4kB (virtual 154MB)",
+      "State": "running",
+      "Status": "Up About a minute (healthy)"
+    },
+    {
+      "Command": "\"/bin/sh /opt/broker\u2026\"",
+      "CreatedAt": "2026-11-11 00:38:12 +0700 +07",
+      "HealthStatus": "healthy",
+      "ID": "d381a017a435",
+      "Image": "eclipse-mosquitto:2.0.22",
+      "Labels": "com.docker.compose.config-hash=c769d704be0b9cdd5aeeacab9761c413ca9a6c045edd4cec3943ac0f7edd5b11,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:8bf6e60e2531db0808e5ce471fc238a53050ec0054576b98f595841a0a491601,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\docker-compose.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.collector.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\compose.esp32.yml,D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\core.override.yml,com.docker.compose.project.working_dir=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure,com.docker.compose.project=hybrid-iot-security,com.docker.compose.service=mosquitto,com.docker.compose.version=5.7.0,desktop.docker.io/binds/0/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\tls\\server.key,desktop.docker.io/binds/0/SourceKind=hostFile,desktop.docker.io/binds/0/Target=/run/tls/server.key,desktop.docker.io/binds/1/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\mosquitto\\mosquitto-tls.conf,desktop.docker.io/binds/1/SourceKind=hostFile,desktop.docker.io/binds/1/Target=/mosquitto/config/mosquitto.conf,desktop.docker.io/binds/2/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\mosquitto\\acl,desktop.docker.io/binds/2/SourceKind=hostFile,desktop.docker.io/binds/2/Target=/mosquitto/config/acl,desktop.docker.io/binds/3/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\password_file,desktop.docker.io/binds/3/SourceKind=hostFile,desktop.docker.io/binds/3/Target=/run/secrets/password_file,desktop.docker.io/binds/4/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\health,desktop.docker.io/binds/4/SourceKind=hostFile,desktop.docker.io/binds/4/Target=/run/secrets/health,desktop.docker.io/binds/6/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\mosquitto\\broker.sh,desktop.docker.io/binds/6/SourceKind=hostFile,desktop.docker.io/binds/6/Target=/opt/broker.sh,desktop.docker.io/binds/8/Source=D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\infrastructure\\secrets\\tls\\server.crt,desktop.docker.io/binds/8/SourceKind=hostFile,desktop.docker.io/binds/8/Target=/run/tls/server.crt,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/1883/tcp=127.0.0.1:1884,desktop.docker.io/ports/8883/tcp=192.168.100.180:8883,org.opencontainers.image.authors=Roger Light <roger@atchoo.org>,org.opencontainers.image.description=Eclipse Mosquitto MQTT Broker,org.opencontainers.image.documentation=https://mosquitto.org/documentation/,org.opencontainers.image.licenses=EPL-2.0 OR BSD-3-Clause,org.opencontainers.image.source=https://github.com/eclipse-mosquitto/mosquitto,org.opencontainers.image.title=eclipse-mosquitto,org.opencontainers.image.url=https://mosquitto.org/,org.opencontainers.image.version=2.0.22",
+      "LocalVolumes": "2",
+      "Mounts": "hybrid-iot-ful\u2026,hybrid-iot-ful\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026,/run/desktop/m\u2026",
+      "Names": "hybrid-iot-security-mosquitto-1",
+      "Networks": "hybrid-iot-security_iot_net",
+      "Platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      },
+      "Ports": "192.168.100.180:8883->8883/tcp, 127.0.0.1:1884->1883/tcp",
+      "RunningFor": "9 minutes ago",
+      "Size": "36.9kB (virtual 16.2MB)",
+      "State": "running",
+      "Status": "Up 9 minutes (healthy)"
+    }
+  ],
+  "indexer": {
+    "status": "green",
+    "number_of_nodes": 1,
+    "active_shards": 22
+  },
+  "collector_persistence": true,
+  "dashboard_http": 200,
+  "wazuh_https": 200,
+  "models": [
+    "qwen3:1.7b"
+  ]
+}

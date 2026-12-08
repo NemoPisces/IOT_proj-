@@ -1,0 +1,31 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"schema_version": 1, "source": "soar", "identity_basis": "mqtt_acl_request_topic", "device_id": "esp32-s3-01", "event_id": "offline-contract-only", "correlation_id": "offline-contract", "collected_at": "2026-11-12T09:51:44.287826+00:00", "event_type": "light_physical_recovery_operator_confirmed", "payload": {"approval_basis": "analyst_override"}}
+'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	collected_at: '2026-11-12T09:51:44.287826+00:00'
+	correlation_id: 'offline-contract'
+	device_id: 'esp32-s3-01'
+	event_id: 'offline-contract-only'
+	event_type: 'light_physical_recovery_operator_confirmed'
+	identity_basis: 'mqtt_acl_request_topic'
+	payload.approval_basis: 'analyst_override'
+	schema_version: '1'
+	source: 'soar'
+
+**Phase 3: Completed filtering (rules).
+	id: '110202'
+	level: '3'
+	description: '[SOAR][HUMAN CHECK] Operator confirmed physical lamp recovery; not an independent sensor measurement'
+	groups: '['hybrid_iot', 'iot_recovery', 'iot_human_verification']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+Unit test OK

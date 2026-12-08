@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "incident_id": "7b49b63cd5aa4985922980f3e027edcd",
+  "backend": "ollama_agent",
+  "advisory_only": true,
+  "can_approve": false,
+  "can_execute": false,
+  "classification": "blocked_publish_attempt",
+  "summary": "Broker đã từ chối một lần publish vào topic được bảo vệ.",
+  "suspected_causes": [
+    "Client cấu hình sai topic hoặc quyền.",
+    "Một client có thể đang thử vượt quyền."
+  ],
+  "supporting_evidence": [
+    {
+      "ref": "incident:c03e5278531dec08",
+      "fact": "Incident ghi nhận rule 110101",
+      "source": "validated_soar_incident"
+    },
+    {
+      "ref": "rule:110101",
+      "fact": "Một publish bị broker từ chối",
+      "source": "versioned_rule_catalog"
+    },
+    {
+      "ref": "alert:eb35e3597b27fcc8",
+      "fact": "Snapshot Wazuh khớp document ID; dữ liệu tối thiểu: {\"actor_id\": \"lab-denied-test\", \"reasons\": [], \"topic\": \"lab/devices/esp32-s3-01/commands\"}",
+      "source": "wazuh_snapshot"
+    },
+    {
+      "ref": "event:6b77de2e723d4bb8",
+      "fact": "heartbeat tại 2026-10-31T06:53:28.673740+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:48c01a53cdff4be5",
+      "fact": "health tại 2026-10-31T06:53:28.880066+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:cf110fbc563f8d05",
+      "fact": "heartbeat tại 2026-10-31T06:53:38.714720+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:238575f57a59bd82",
+      "fact": "health tại 2026-10-31T06:53:39.123080+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:c1114954388f1423",
+      "fact": "heartbeat tại 2026-10-31T06:53:48.601405+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:c1ca570812e8c279",
+      "fact": "health tại 2026-10-31T06:53:48.863612+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:b5d520492841acc8",
+      "fact": "heartbeat tại 2026-10-31T06:53:58.781936+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:b5ea780fa5f639e6",
+      "fact": "health tại 2026-10-31T06:53:59.192066+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:dd2cb37d36a47f0b",
+      "fact": "heartbeat tại 2026-10-31T06:54:08.816384+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:65d94e9a9e621882",
+      "fact": "health tại 2026-10-31T06:54:09.035452+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:244025ea62497717",
+      "fact": "heartbeat tại 2026-10-31T06:54:18.852492+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:99706565251acb08",
+      "fact": "health tại 2026-10-31T06:54:19.057892+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:83a73f67d573347f",
+      "fact": "heartbeat tại 2026-10-31T06:54:28.887707+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:d21d391fa84f29d7",
+      "fact": "health tại 2026-10-31T06:54:29.090985+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:f288e51b96b5d524",
+      "fact": "heartbeat tại 2026-10-31T06:54:38.937827+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:980f56d815a320f1",
+      "fact": "health tại 2026-10-31T06:54:39.190739+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:6cd5675df591fe31",
+      "fact": "heartbeat tại 2026-10-31T06:54:48.956671+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:289a9c5318e9cd32",
+      "fact": "health tại 2026-10-31T06:54:49.160916+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:0c1318a5b39df88a",
+      "fact": "heartbeat tại 2026-10-31T06:54:58.992906+00:00; {\"reasons\": [], \"status\": \"ONLINE\"}",
+      "source": "collector_time_window_context"
+    },
+    {
+      "ref": "event:d7abed16dca8c9ba",
+      "fact": "health tại 2026-10-31T06:54:59.200355+00:00; {\"light\": false, \"motion\": false, \"reasons\": []}",
+      "source": "collector_time_window_context"
+    }
+  ],
+  "confidence": {
+    "observation": "high",
+    "malicious_intent": "undetermined",
+    "basis": "Rule và bằng chứng, không phải xác suất thống kê đã hiệu chuẩn."
+  },
+  "uncertainty": [
+    "Chưa đủ bằng chứng để kết luận ý đồ tấn công.",
+    "Trạng thái incident là bản ghi tại lúc đọc, không xác nhận đầu ra cơ khí hoặc quyền hiện tại.",
+    "Không có metadata mạng gắn với incident; không suy đoán IP từ Docker NAT.",
+    "Lịch sử lấy từ snapshot đã thu thập trước, không phải truy vấn realtime mới."
+  ],
+  "recommended_actions": [
+    {
+      "code": "review_acl",
+      "text": "Đối chiếu quyền topic và danh tính do broker xác thực."
+    },
+    {
+      "code": "review_history",
+      "text": "Đối chiếu lịch sử thiết bị và chuỗi thời gian quanh cảnh báo."
+    },
+    {
+      "code": "request_analyst_review",
+      "text": "Chuyển analyst xem bằng chứng; mọi phản ứng cần đi qua SOAR và phê duyệt."
+    }
+  ],
+  "context_sha256": "31dbfc0f0e1ab8934439bc651d7977daddc1bc1296da0209b0ddad841fac2964",
+  "fallback_reason": null,
+  "investigation_trace": [
+    {
+      "turn": 1,
+      "tool": "get_rule",
+      "arguments": {},
+      "result_evidence_refs": [
+        "rule:110101"
+      ]
+    },
+    {
+      "turn": 2,
+      "tool": "get_incident",
+      "arguments": {},
+      "result_evidence_refs": [
+        "alert:eb35e3597b27fcc8",
+        "incident:c03e5278531dec08"
+      ]
+    },
+    {
+      "turn": 3,
+      "tool": "get_recent_activity",
+      "arguments": {},
+      "result_evidence_refs": [
+        "event:0c1318a5b39df88a",
+        "event:289a9c5318e9cd32",
+        "event:6cd5675df591fe31",
+        "event:83a73f67d573347f",
+        "event:980f56d815a320f1",
+        "event:d21d391fa84f29d7",
+        "event:d7abed16dca8c9ba",
+        "event:f288e51b96b5d524"
+      ]
+    }
+  ],
+  "model": "qwen3:1.7b",
+  "tool_protocol": "structured",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_assessment": {
+    "summary": "Broker đã từ chối một lần publish vào topic được bảo vệ.",
+    "confidence": "medium",
+    "suspected_causes": [
+      "ACL không đúng"
+    ],
+    "evidence_refs": [
+      "alert:eb35e3597b27fcc8",
+      "incident:c03e5278531dec08"
+    ],
+    "uncertainty": [
+      "Không có bằng chứng rõ ràng về hành vi của người dùng"
+    ],
+    "recommendation_codes": [
+      "review_acl"
+    ]
+  },
+  "model_summary_policy": "canonical_rule_observation_model_cannot_rewrite",
+  "model_confidence_note": "Tự đánh giá của mô hình, không phải xác suất đã hiệu chuẩn."
+}

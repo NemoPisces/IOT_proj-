@@ -1,0 +1,40 @@
+{
+  "took": 2,
+  "timed_out": false,
+  "_shards": {
+    "total": 9,
+    "successful": 9,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 2,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+      {
+        "_index": "wazuh-alerts-4.x-2026.11.12",
+        "_id": "cNo3z6EBghhSO-txqijU",
+        "_score": null,
+        "_source": {
+          "data": {
+            "payload": {
+              "policy_id": "6d9afe2d7b4b4d4198afbb85829c6303"
+            }
+          },
+          "rule": {
+            "level": 9,
+            "description": "[SC03][DETECT] PIR lighting policy violated: MANUAL + motion + output OFF; physical feedback unverified",
+            "id": "110200"
+          },
+          "timestamp": "2026-11-12T10:04:51.101+0000"
+        },
+        "sort": [
+          1794477891101
+        ]
+      }
+    ]
+  }
+}

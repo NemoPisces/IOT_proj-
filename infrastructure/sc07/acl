@@ -1,0 +1,6 @@
+user plug-01
+topic readwrite lab/devices/plug-01/#
+
+user sc07-load
+topic read lab/sc07/pressure/#
+topic write lab/sc07/pressure/#

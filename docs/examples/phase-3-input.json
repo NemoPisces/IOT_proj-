@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "event_id": "6c9a5b81d3a841198a0196ca2bd20eb7",
+  "boot_id": "4439ea2dff8e4c878e4ef6998303fa8d",
+  "sequence": 15,
+  "device_timestamp": "2026-10-28T08:26:41.171243Z",
+  "device_id": "temperature-01",
+  "source": "simulator",
+  "simulated": true,
+  "device_type": "temperature",
+  "mode": "normal",
+  "event_type": "telemetry",
+  "result": "success",
+  "correlation_id": "6a83ced993cc4739a6bbb70066c9b9dd",
+  "payload": {
+    "health": "OK",
+    "battery_percent": 86.5,
+    "temperature_c": 26.19,
+    "humidity_percent": 53.08
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "report_generated_utc": "2026-10-31T07:08:02.087580+00:00",
+  "python_tests_passed": 26,
+  "wazuh_logtests_passed": 10,
+  "live": {
+    "evidence_type": "real_wazuh_alert_to_incident_and_dry_run",
+    "incident_id": "7b49b63cd5aa4985922980f3e027edcd",
+    "wazuh_document_id": "xla9kKEBrzWU89iDGmog",
+    "rule_id": "110101",
+    "dry_run": {
+      "dry_run": true,
+      "action": "restrict",
+      "target": "lab-denied-test",
+      "requires_approval": true
+    },
+    "duplicate_alert_idempotent": true,
+    "main_broker_acl_unchanged": true,
+    "acl_sha256": "59d1d3aa5649402529a38a6f1b551eca6f4c59ce6e9bbfe9bf68c9914d2161ca",
+    "approval_issued_for_main_broker": false,
+    "live_action_executed": false,
+    "soar_audit_indexed_rule": "110120",
+    "soar_audit_count": 3
+  },
+  "sandbox": {
+    "evidence_type": "isolated_real_broker_with_synthetic_alert_and_approval",
+    "main_broker_modified": false,
+    "baseline_puback": 16,
+    "existing_session_denied_puback": 135,
+    "normal_client_puback": 16,
+    "restored_puback": 16,
+    "replayed_execution_idempotent": true,
+    "evidence_directory": "F:\\iot\\hybrid-iot-security\\evidence\\local\\phase7\\sandbox-8ad22164a2df4495b149584891019c00"
+  },
+  "main_approvals_count": 0,
+  "main_action_started_count": 0,
+  "current_main_acl_hash_verified": true,
+  "phase8_started": false
+}

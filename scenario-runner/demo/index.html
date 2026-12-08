@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__CSRF_TOKEN__"><title>Tổng quan · IoT Security</title>
+<link rel="stylesheet" href="/console.css"><script src="/console.js" defer></script><script src="/overview.js" defer></script></head>
+<body data-page="overview">
+<header class="top">
+  <div class="brand"><h1>Tổng quan hệ thống</h1><p>Sự cố gần đây và các việc đang chờ xử lý</p></div>
+  <nav class="main-nav" aria-label="Điều hướng chính"><a href="/" aria-current="page">Tổng quan</a><a href="/defender">Defender</a></nav>
+  <ul class="health" aria-label="Trạng thái thành phần">
+    <li id="h-wazuh" class="h unknown"><span class="dot"></span><b>Wazuh</b><small>Đang kết nối</small></li>
+    <li id="h-suricata" class="h unknown"><span class="dot"></span><b>Suricata</b><small>Đang kết nối</small></li>
+    <li id="h-esp32" class="h unknown"><span class="dot"></span><b>ESP32</b><small>Đang kết nối</small></li>
+  </ul>
+</header>
+<main>
+  <div id="overview-message" class="banner error" role="status" aria-live="polite" hidden></div>
+  <section class="card" aria-labelledby="summary-title">
+    <div class="card-head"><h2 id="summary-title">Tình hình xử lý</h2><span id="updated" class="muted">Đang tải…</span></div>
+    <div id="metrics" class="summary-grid"></div>
+  </section>
+  <section class="card" aria-labelledby="recent-title">
+    <div class="card-head"><h2 id="recent-title">Sự cố gần đây</h2><button id="overview-refresh" class="ghost" type="button">Cập nhật</button></div>
+    <div id="recent-incidents" class="recent-list"></div>
+    <a class="more-link" href="/defender">Xem tất cả sự cố →</a>
+  </section>
+  <details class="tech card"><summary>Chi tiết hệ thống</summary><div class="tech-body">
+    <p class="muted">AI phân tích và đề xuất. SOAR thực hiện hành động được phép; thay đổi hệ thống cần người vận hành phê duyệt.</p>
+    <a href="https://127.0.0.1:8443" target="_blank" rel="noopener">Mở Wazuh</a>
+    <details><summary>Số liệu gốc từ nhật ký xử lý</summary><pre id="overview-data" class="json">Chưa có dữ liệu.</pre></details>
+  </div></details>
+</main>
+</body></html>

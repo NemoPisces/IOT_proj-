@@ -1,0 +1,2 @@
+# Explicit benign marker. This verifies IDS visibility, not attack detection.
+alert mqtt any any -> any 1883 (msg:"LAB ONLY Phase 5 visibility marker"; flow:established,to_server; mqtt.publish.topic; content:"lab/test/lab-denied-test/events"; startswith; endswith; mqtt.publish.message; content:"PHASE5_VISIBILITY_MARKER"; startswith; endswith; sid:1000001; rev:1;)

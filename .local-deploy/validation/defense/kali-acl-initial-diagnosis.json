@@ -1,0 +1,12 @@
+{
+  "initial_kali_run": "da22c3427e9246f8b2dd5ce35ceee7b8",
+  "broker_denial_observed": 3,
+  "wazuh_rule": "110101",
+  "tls_listener_missing_username_binding_fixed": true,
+  "old_alerts_preserved": true,
+  "old_soar_collection_artifact": "evidence\\local\\soar\\investigations\\55c9925afca641bea0f31d4508b48f9c-20261111T180546027467Z.json",
+  "old_case_verified_identity": false,
+  "agent_initial_failure": "cold_model_first_request_timeout",
+  "model_keep_alive": "30m",
+  "kali_repeat_pending": true
+}

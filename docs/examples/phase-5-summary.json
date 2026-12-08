@@ -1,0 +1,56 @@
+﻿{
+    "date":  "2026-10-31",
+    "suricata":  "8.0.8",
+    "image":  "jasonish/suricata:8.0@sha256:d5a3a1785299ab40918d465e54fedf8e3afeeedba76bb64b0cc74dbc20bda2c3",
+    "captures":  [
+                     {
+                         "directory":  "20261031T034939160Z-simulators",
+                         "packet_count":  325,
+                         "sha256":  "07C61FE07124DA9155DD69F6AE58AC2A68494377317A6664B50D5BAF52A22929",
+                         "interface":  "eth0 in broker network namespace",
+                         "filter":  "tcp port 1883"
+                     },
+                     {
+                         "directory":  "20261031T035036978Z-tls",
+                         "packet_count":  99,
+                         "sha256":  "0C60429C5F8B73BE185F6E19DA0058DEF7F88FCC0AABD640C748836717FFD031",
+                         "interface":  "eth0 in broker network namespace",
+                         "filter":  "tcp port 8883"
+                     },
+                     {
+                         "directory":  "20261031T035511906Z-simulators",
+                         "packet_count":  346,
+                         "sha256":  "669B621BB0D9A1D6ADAF016AB2B1298213648A4FBEC6A1892FBD7FD0704EB477",
+                         "interface":  "eth0 in broker network namespace",
+                         "filter":  "tcp port 1883"
+                     }
+                 ],
+    "live":  {
+                 "packets":  1247,
+                 "kernel_drops":  0,
+                 "alerts":  1,
+                 "flows":  10,
+                 "signature_id":  1000001,
+                 "marker_timestamp":  "2026-10-31T03:55:21.365714+0000",
+                 "sensor_stopped_after_test":  true
+             },
+    "offline_tls":  {
+                        "packets":  99,
+                        "tls_events":  1,
+                        "flows":  1,
+                        "version":  "TLS 1.2",
+                        "scope":  "Replay of physically captured ESP32 session, not live TLS metadata test"
+                    },
+    "offline_marker":  {
+                           "packets":  346,
+                           "alerts":  1,
+                           "flows":  8
+                       },
+    "limitations":  [
+                        "Benign marker is not an attack detector",
+                        "Checksum verification disabled at pre-offload Docker capture point only",
+                        "ESP32 source is NAT translated; broker identity log and Wi-Fi PCAP used",
+                        "No Wazuh ingestion",
+                        "Phase 4 Wi-Fi loss test remains deferred"
+                    ]
+}

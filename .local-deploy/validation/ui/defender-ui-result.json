@@ -1,0 +1,22 @@
+{
+  "changes": [
+    "five-stage incident workflow",
+    "scope-aware status",
+    "result popups with dismissal and toggle",
+    "no historical popup replay",
+    "approval pinned to selected incident",
+    "technical evidence collapsed"
+  ],
+  "checks": {
+    "node_syntax": "passed",
+    "workflow_cases": 9,
+    "notification_cases": 5,
+    "dashboard_pytest": 16,
+    "browser_js_errors": 0,
+    "duplicate_ids": 0,
+    "desktop_overflow": false,
+    "live_readonly_sync_popup": "received and completed verified"
+  },
+  "no_firmware_upload": true,
+  "no_automatic_mutation_policy_change": true
+}

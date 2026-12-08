@@ -1,0 +1,35 @@
+services:
+  mosquitto:
+    ports:
+      - "${MQTT_LAN_IP:-127.0.0.1}:8883:8883"
+      # One explicit LAN binding. Publishing container port 8883 on two non-loopback
+      # host addresses fails on the installed Docker Desktop port forwarder.
+      # Kali must resolve iot-broker.lab to the same MQTT_LAN_IP as the ESP32.
+    volumes:
+      - ./mosquitto/mosquitto-tls.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./secrets/tls/server.crt:/run/tls/server.crt:ro
+      - ./secrets/tls/server.key:/run/tls/server.key:ro
+  command-gateway:
+    image: hybrid-iot-collector:phase3
+    build:
+      context: ../collector
+    command: ["python", "-m", "collector.gateway"]
+    restart: unless-stopped
+    depends_on:
+      mosquitto:
+        condition: service_healthy
+    networks: [iot_net]
+    volumes:
+      - ./secrets/gateway_password:/run/secrets/mqtt_password:ro
+    user: "1883:1883"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 96m
+    cpus: 0.25
+    logging:
+      driver: local
+      options:
+        max-size: "3m"
+        max-file: "3"

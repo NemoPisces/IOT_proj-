@@ -1,0 +1,16 @@
+# PROPOSED, NOT APPLIED. Makes the Collector record broker session fields (source IP:port, protocol,
+# keepalive, QoS, size, MQTT action) on every blocked-publish event, so Wazuh no longer depends on the
+# raw Mosquitto log still being available.
+# Mounts three read-only source files over the image's copies. No rebuild, no new dependency, no
+# Mosquitto/Wazuh configuration change. Volumes are untouched; the Collector resumes from its checkpoint.
+# Apply (restarts ONLY the collector container, a few seconds without ingest):
+#   docker compose -f infrastructure/docker-compose.yml -f infrastructure/compose.collector.yml -f infrastructure/compose.esp32.yml \
+#     -f infrastructure/compose.integrity.yml -f infrastructure/compose.gateway-audit.yml -f .local-deploy/core.override.yml \
+#     -f .local-deploy/handoff-collector.override.yml -f .local-deploy/collector-sessions.override.yml up -d --no-build --no-deps collector
+# Roll back: run the same command without the last -f file.
+services:
+  collector:
+    volumes:
+      - ../collector/brokerlog.py:/app/collector/brokerlog.py:ro
+      - ../collector/broker.py:/app/collector/broker.py:ro
+      - ../collector/main.py:/app/collector/main.py:ro

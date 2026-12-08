@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "buildNum": {
+      "userValue": "414902"
+    },
+    "defaultIndex": {
+      "userValue": "wazuh-alerts-*"
+    },
+    "timeline:max_buckets": {
+      "userValue": 200000
+    },
+    "metaFields": {
+      "userValue": [
+        "_source",
+        "_index"
+      ]
+    },
+    "timepicker:timeDefaults": {
+      "userValue": "{\"from\": \"now-24h\", \"to\": \"now\"}"
+    },
+    "timepicker:refreshIntervalDefaults": {
+      "userValue": "{\"pause\": false, \"value\": 30000}"
+    },
+    "dateFormat:tz": {
+      "userValue": "Asia/Ho_Chi_Minh"
+    },
+    "defaultRoute": {
+      "isOverridden": true,
+      "userValue": "/app/dashboards#/view/hybrid-iot-soc-v1"
+    }
+  }
+}

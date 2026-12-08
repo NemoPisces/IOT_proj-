@@ -1,0 +1,33 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"schema_version": 1, "source": "mosquitto", "identity_basis": "local_broker_log", "device_id": "esp32-s3-01", "event_id": "offline-contract-only", "correlation_id": "offline-contract", "collected_at": "2026-11-12T09:51:44.287826+00:00", "event_type": "mqtt_publish_denied", "payload": {"actor_id": "lab-denied-test", "identity_basis": "broker_username_as_clientid", "topic": "lab/requests/node-red/esp32-s3-01"}}
+'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	collected_at: '2026-11-12T09:51:44.287826+00:00'
+	correlation_id: 'offline-contract'
+	device_id: 'esp32-s3-01'
+	event_id: 'offline-contract-only'
+	event_type: 'mqtt_publish_denied'
+	identity_basis: 'local_broker_log'
+	payload.actor_id: 'lab-denied-test'
+	payload.identity_basis: 'broker_username_as_clientid'
+	payload.topic: 'lab/requests/node-red/esp32-s3-01'
+	schema_version: '1'
+	source: 'mosquitto'
+
+**Phase 3: Completed filtering (rules).
+	id: '110101'
+	level: '7'
+	description: '[SC01][BLOCKED] Broker ACL denied protected MQTT publish; actor=lab-denied-test'
+	groups: '['hybrid_iot', 'iot_security_detection', 'iot_sc01', 'iot_blocked_request', 'access_denied']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+Unit test OK

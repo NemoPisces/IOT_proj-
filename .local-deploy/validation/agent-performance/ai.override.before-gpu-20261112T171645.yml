@@ -1,0 +1,10 @@
+services:
+  ollama:
+    gpus: !reset []
+    environment:
+      OLLAMA_MODELS: /models
+    volumes:
+      - "D:/Downloadgg/hybrid-iot-security-FULL/hybrid-iot-security/evidence/local/ai/runtime/models:/models"
+volumes:
+  ollama_models:
+    name: hybrid-iot-full-20261111_ollama_models

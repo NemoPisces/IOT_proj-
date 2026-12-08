@@ -1,0 +1,7 @@
+volumes:
+  broker_data:
+    name: hybrid-iot-full-20261111_broker_data
+  broker_logs:
+    name: hybrid-iot-full-20261111_broker_logs
+  collector_data:
+    name: hybrid-iot-full-20261111_collector_data

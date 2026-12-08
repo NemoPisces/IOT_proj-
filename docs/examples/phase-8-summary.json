@@ -1,0 +1,37 @@
+{
+  "phase": 8,
+  "verified_utc": "2026-11-01T01:56:42.899320+00:00",
+  "tests_passed": 41,
+  "runtime": "Ollama 0.40.13 Windows portable CPU",
+  "model": "qwen3:1.7b",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "tool_protocol": "structured",
+  "archive_sha256": "7afa38624fa62ee5d8293422d0ab084c1bb4603134c7f4dafce11a033b57cc19",
+  "cloud_disabled_observed": true,
+  "real_model_passed": true,
+  "live_validation": {
+    "verified_utc": "2026-11-01T01:53:43.157652+00:00",
+    "results": [
+      {
+        "incident_id": "7b49b63cd5aa4985922980f3e027edcd",
+        "backend": "ollama_agent",
+        "activity_count": 20,
+        "json_report": "F:\\iot\\hybrid-iot-security\\evidence\\local\\ai\\validation\\7b49b63cd5aa4985922980f3e027edcd-model.json",
+        "markdown_report": "F:\\iot\\hybrid-iot-security\\evidence\\local\\ai\\validation\\7b49b63cd5aa4985922980f3e027edcd-model.md",
+        "tools_called": [
+          "get_rule",
+          "get_incident",
+          "get_recent_activity"
+        ],
+        "fallback_reason": null
+      }
+    ],
+    "soar_state_unchanged": true,
+    "broker_acl_unchanged": true,
+    "acl_sha256": "59d1d3aa5649402529a38a6f1b551eca6f4c59ce6e9bbfe9bf68c9914d2161ca",
+    "real_model_required": true,
+    "real_model_passed": true
+  },
+  "summary_policy": "canonical_rule_observation_model_cannot_rewrite",
+  "phase9_started": false
+}

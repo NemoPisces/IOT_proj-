@@ -1,0 +1,7 @@
+services:
+  wazuh.manager:
+    volumes:
+      - type: bind
+        source: ${GATEWAY_AUDIT_DIR:?Set GATEWAY_AUDIT_DIR}
+        target: /gateway
+        read_only: true

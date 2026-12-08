@@ -1,0 +1,11 @@
+{
+  "requested_at": "2026-11-11T15:29:57.118610+00:00",
+  "port": "COM7",
+  "status": "waiting_for_windows_usb_recovery",
+  "windows_error": 433,
+  "file_count": 7,
+  "runtime_validated": true,
+  "backup_before_write": true,
+  "uploaded": false,
+  "command": "scripts/deploy_esp32_runtime.py --port COM7 --execute"
+}

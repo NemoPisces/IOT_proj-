@@ -1,0 +1,2903 @@
+{
+  "status": "NOT_PASS_detector_pir_pulse_reset_bug_fixed_no_soar_recovery",
+  "user_observed_lamp_off_during_motion": true,
+  "return_to_auto_source": "web_at_09:06:04Z",
+  "records": [
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "MdoBz6EBghhSO-txPiWM",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:20Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7901",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:20Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "546",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:20.676290Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7901",
+          "event_id": "6a154c13097a4b65b22f330d210f6084",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7901",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "fcb97966211d23b8a6d7d6a8547543f315ffdf60485dc19556f45a0a766df369",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 56,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"6a154c13097a4b65b22f330d210f6084\",\"collected_at\":\"2026-11-12T09:05:20.676290Z\",\"device_timestamp\":\"2026-11-12T09:05:20Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:20Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7901\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"fcb97966211d23b8a6d7d6a8547543f315ffdf60485dc19556f45a0a766df369\",\"raw_bytes\":546,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7901\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7901},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:22.544Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474322.1072856",
+        "timestamp": "2026-11-12T09:05:22.544+0000"
+      },
+      "sort": [
+        1794474322544
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "MtoBz6EBghhSO-txQiV1",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "null",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "source": "command_gateway",
+          "collected_at": "2026-11-12T09:05:26.424341Z",
+          "schema_version": "1",
+          "result": "enqueued",
+          "correlation_id_origin": "preserved",
+          "event_id": "656514d9a27048098290b52df066fd07",
+          "event_type": "command_forward_enqueued",
+          "payload": {
+            "mqtt_dup": "false",
+            "action": "set_light_mode",
+            "actor_id": "node-red",
+            "identity_basis": "mqtt_acl_request_topic",
+            "request_sha256": "24d0beed669c65fd23ee0caae2541593bfd9cbf1e6860ba3244df15bb7ad79cd",
+            "mqtt_rc": "0"
+          },
+          "device_timestamp": "null",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-mode",
+          "validation_errors": [],
+          "identity_basis": "mqtt_acl_request_topic"
+        },
+        "rule": {
+          "firedtimes": 1,
+          "mail": false,
+          "level": 3,
+          "description": "Gateway enqueued command; device execution requires separate evidence",
+          "groups": [
+            "hybrid_iot",
+            "gateway_telemetry"
+          ],
+          "id": "110192"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"656514d9a27048098290b52df066fd07\",\"collected_at\":\"2026-11-12T09:05:26.424341Z\",\"device_timestamp\":null,\"device_timestamp_utc\":null,\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"command_gateway\",\"event_type\":\"command_forward_enqueued\",\"result\":\"enqueued\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-mode\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"identity_basis\":\"mqtt_acl_request_topic\",\"request_sha256\":\"24d0beed669c65fd23ee0caae2541593bfd9cbf1e6860ba3244df15bb7ad79cd\",\"mqtt_dup\":false,\"action\":\"set_light_mode\",\"mqtt_rc\":0},\"validation_errors\":[],\"identity_basis\":\"mqtt_acl_request_topic\"}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:26.551Z",
+        "location": "/gateway/events.ndjson",
+        "id": "1794474326.1075285",
+        "timestamp": "2026-11-12T09:05:26.551+0000"
+      },
+      "sort": [
+        1794474326551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "ONoBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:26Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7904",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:26Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "553",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:26.717994Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7904",
+          "event_id": "e26ad174f70c4a6ba5f13474ba6ec7cb",
+          "device_source": "mqtt",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-mode",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "a484d955d87a1191ed0341ba4d2eb821965831d63d73466b4be1ccf745fce316",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 61,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"e26ad174f70c4a6ba5f13474ba6ec7cb\",\"collected_at\":\"2026-11-12T09:05:26.717994Z\",\"device_timestamp\":\"2026-11-12T09:05:26Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:26Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-mode\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"a484d955d87a1191ed0341ba4d2eb821965831d63d73466b4be1ccf745fce316\",\"raw_bytes\":553,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7904\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"mqtt\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7904},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1087563",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "NNoBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:26Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7905",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:26Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "547",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:26.920250Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7905",
+          "event_id": "c1766516ee834629b86776bfa9df185d",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7905",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "0d42f877df956af9659fb79bd155b550b845166e8ece5ac9bba123c383872bf9",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 57,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"c1766516ee834629b86776bfa9df185d\",\"collected_at\":\"2026-11-12T09:05:26.920250Z\",\"device_timestamp\":\"2026-11-12T09:05:26Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:26Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7905\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"0d42f877df956af9659fb79bd155b550b845166e8ece5ac9bba123c383872bf9\",\"raw_bytes\":547,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7905\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7905},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1078179",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "NdoBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:27Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7908",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:27Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "546",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:28.250736Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7908",
+          "event_id": "5f94fd27d62d49aeaa31959e06a711b9",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7908",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "0b0a65879561c2f2c1e75aeef6f7f6119094f9471ab71dfd415e73be706e7139",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 59,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"5f94fd27d62d49aeaa31959e06a711b9\",\"collected_at\":\"2026-11-12T09:05:28.250736Z\",\"device_timestamp\":\"2026-11-12T09:05:27Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:27Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7908\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"0b0a65879561c2f2c1e75aeef6f7f6119094f9471ab71dfd415e73be706e7139\",\"raw_bytes\":546,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7908\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7908},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1080600",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "NtoBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:27Z",
+          "device_event_type": "motion_detected",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7907",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_detected",
+          "payload": {
+            "uptime_ms": "59692994",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:27Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "395",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:28.048367Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7907",
+          "event_id": "97651f745ff84befb48497141510c383",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7907",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "c72a7068ba9ba50913d7db0f4cc8680a64fd3a46041c8b5a6173b4834eeb5158",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 58,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"97651f745ff84befb48497141510c383\",\"collected_at\":\"2026-11-12T09:05:28.048367Z\",\"device_timestamp\":\"2026-11-12T09:05:27Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:27Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_detected\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7907\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59692994,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"c72a7068ba9ba50913d7db0f4cc8680a64fd3a46041c8b5a6173b4834eeb5158\",\"raw_bytes\":395,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7907\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_detected\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7907},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1083019",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "N9oBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:27Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7906",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:27Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "547",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:27.235230Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7906",
+          "event_id": "a3a15b6319e241169cb94733f0cacd82",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7906",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "64f8d9c4fac52938ff00a34a605dc233cedad5df2df99daf6ebb5437969e9a5f",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 60,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"a3a15b6319e241169cb94733f0cacd82\",\"collected_at\":\"2026-11-12T09:05:27.235230Z\",\"device_timestamp\":\"2026-11-12T09:05:27Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:27Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7906\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"64f8d9c4fac52938ff00a34a605dc233cedad5df2df99daf6ebb5437969e9a5f\",\"raw_bytes\":547,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7906\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7906},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1085142",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "OdoBz6EBghhSO-txRiVg",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:26Z",
+          "device_event_type": "command_executed",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7903",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "command_executed",
+          "payload": {
+            "action": "set_light_mode",
+            "actor_id": "node-red"
+          },
+          "device_timestamp": "2026-11-12T09:05:26Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "412",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:27.111175Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7903",
+          "event_id": "7cad3178800a492f8ca063e0d8e5c91b",
+          "device_source": "mqtt",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-mode",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "6625795cb712929cd5caf44d1f95c47a96c8c5f9466b807898980d6b6f9e48eb",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 1,
+          "mail": false,
+          "level": 3,
+          "description": "IoT command executed; rate correlation input",
+          "groups": [
+            "hybrid_iot"
+          ],
+          "id": "110106"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"7cad3178800a492f8ca063e0d8e5c91b\",\"collected_at\":\"2026-11-12T09:05:27.111175Z\",\"device_timestamp\":\"2026-11-12T09:05:26Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:26Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"command_executed\",\"result\":\"success\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-mode\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"action\":\"set_light_mode\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"6625795cb712929cd5caf44d1f95c47a96c8c5f9466b807898980d6b6f9e48eb\",\"raw_bytes\":412,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7903\",\"validation_status\":\"valid\",\"device_event_type\":\"command_executed\",\"device_result\":\"success\",\"device_source\":\"mqtt\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7903},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.551Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1089996",
+        "timestamp": "2026-11-12T09:05:28.551+0000"
+      },
+      "sort": [
+        1794474328551
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "OtoBz6EBghhSO-txSiVG",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "null",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "source": "command_gateway",
+          "collected_at": "2026-11-12T09:05:28.426769Z",
+          "schema_version": "1",
+          "result": "enqueued",
+          "correlation_id_origin": "preserved",
+          "event_id": "a3c40dd5ee254782b77b1c0f23c9b81e",
+          "event_type": "command_forward_enqueued",
+          "payload": {
+            "mqtt_dup": "false",
+            "action": "set_light",
+            "actor_id": "node-red",
+            "identity_basis": "mqtt_acl_request_topic",
+            "request_sha256": "f940aeda949ac3720ca218b23c54a0cfd3d8e38a9f47a5a4abb62c9d004a34cc",
+            "mqtt_rc": "0"
+          },
+          "device_timestamp": "null",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-off",
+          "validation_errors": [],
+          "identity_basis": "mqtt_acl_request_topic"
+        },
+        "rule": {
+          "firedtimes": 2,
+          "mail": false,
+          "level": 3,
+          "description": "Gateway enqueued command; device execution requires separate evidence",
+          "groups": [
+            "hybrid_iot",
+            "gateway_telemetry"
+          ],
+          "id": "110192"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"a3c40dd5ee254782b77b1c0f23c9b81e\",\"collected_at\":\"2026-11-12T09:05:28.426769Z\",\"device_timestamp\":null,\"device_timestamp_utc\":null,\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"command_gateway\",\"event_type\":\"command_forward_enqueued\",\"result\":\"enqueued\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-off\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"identity_basis\":\"mqtt_acl_request_topic\",\"request_sha256\":\"f940aeda949ac3720ca218b23c54a0cfd3d8e38a9f47a5a4abb62c9d004a34cc\",\"mqtt_dup\":false,\"action\":\"set_light\",\"mqtt_rc\":0},\"validation_errors\":[],\"identity_basis\":\"mqtt_acl_request_topic\"}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.562Z",
+        "location": "/gateway/events.ndjson",
+        "id": "1794474328.1092110",
+        "timestamp": "2026-11-12T09:05:28.562+0000"
+      },
+      "sort": [
+        1794474328562
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "O9oBz6EBghhSO-txSiVG",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:28Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7910",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:28Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "551",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:28.660359Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7910",
+          "event_id": "811fd3457fa14cf4b67b9ce5b4903887",
+          "device_source": "mqtt",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-off",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "d8ab0729f82df3bee8386a351d4f357837d592546c30e8e9ffdcf2c26e681a95",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 62,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"811fd3457fa14cf4b67b9ce5b4903887\",\"collected_at\":\"2026-11-12T09:05:28.660359Z\",\"device_timestamp\":\"2026-11-12T09:05:28Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:28Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-off\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"d8ab0729f82df3bee8386a351d4f357837d592546c30e8e9ffdcf2c26e681a95\",\"raw_bytes\":551,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7910\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"mqtt\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7910},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:28.696Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474328.1093698",
+        "timestamp": "2026-11-12T09:05:28.696+0000"
+      },
+      "sort": [
+        1794474328696
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "PdoBz6EBghhSO-txTiU0",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:28Z",
+          "device_event_type": "command_executed",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7909",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "command_executed",
+          "payload": {
+            "action": "set_light",
+            "actor_id": "node-red"
+          },
+          "device_timestamp": "2026-11-12T09:05:28Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "406",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:28.692112Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7909",
+          "event_id": "ee3f5fbee9a048d18278cde0df764b2a",
+          "device_source": "mqtt",
+          "correlation_id": "a814488cc4fa40e88608c8d85b04178b-off",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "3eef456582c48090d2a0f9fc7b831207b6b76d712c8de416098d832cb3702661",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 2,
+          "mail": false,
+          "level": 3,
+          "description": "IoT command executed; rate correlation input",
+          "groups": [
+            "hybrid_iot"
+          ],
+          "id": "110106"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"ee3f5fbee9a048d18278cde0df764b2a\",\"collected_at\":\"2026-11-12T09:05:28.692112Z\",\"device_timestamp\":\"2026-11-12T09:05:28Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:28Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"command_executed\",\"result\":\"success\",\"correlation_id\":\"a814488cc4fa40e88608c8d85b04178b-off\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"action\":\"set_light\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"3eef456582c48090d2a0f9fc7b831207b6b76d712c8de416098d832cb3702661\",\"raw_bytes\":406,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7909\",\"validation_status\":\"valid\",\"device_event_type\":\"command_executed\",\"device_result\":\"success\",\"device_source\":\"mqtt\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7909},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:30.555Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474330.1097421",
+        "timestamp": "2026-11-12T09:05:30.555+0000"
+      },
+      "sort": [
+        1794474330555
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "QNoBz6EBghhSO-txTiU0",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:28Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7911",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:28Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "546",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:28.869236Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7911",
+          "event_id": "f44dbe825137442389cecf7f9e4cc386",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7911",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "6cf24765947f52bb906ace9d5dbe5de324c2c500ba650863ceeeebbf81ce9ccf",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 63,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"f44dbe825137442389cecf7f9e4cc386\",\"collected_at\":\"2026-11-12T09:05:28.869236Z\",\"device_timestamp\":\"2026-11-12T09:05:28Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:28Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7911\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"6cf24765947f52bb906ace9d5dbe5de324c2c500ba650863ceeeebbf81ce9ccf\",\"raw_bytes\":546,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7911\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7911},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:30.555Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474330.1104063",
+        "timestamp": "2026-11-12T09:05:30.555+0000"
+      },
+      "sort": [
+        1794474330555
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "PtoBz6EBghhSO-txTiU0",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:29Z",
+          "device_event_type": "motion_cleared",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7912",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_cleared",
+          "payload": {
+            "uptime_ms": "59694524",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:29Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "394",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:29.683812Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7912",
+          "event_id": "991377e24d2749e49ad77df7ddd4e344",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7912",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "9e8cbf441640fa99f46263279473546ba68ae7656875175413b25d1f250007ba",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 64,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"991377e24d2749e49ad77df7ddd4e344\",\"collected_at\":\"2026-11-12T09:05:29.683812Z\",\"device_timestamp\":\"2026-11-12T09:05:29Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:29Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_cleared\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7912\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59694524,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"9e8cbf441640fa99f46263279473546ba68ae7656875175413b25d1f250007ba\",\"raw_bytes\":394,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7912\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_cleared\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7912},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:30.556Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474330.1099523",
+        "timestamp": "2026-11-12T09:05:30.556+0000"
+      },
+      "sort": [
+        1794474330556
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "P9oBz6EBghhSO-txTiU0",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:29Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7913",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:29Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "547",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:29.858027Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7913",
+          "event_id": "f78c54d9571f4aefa78c63d5557d5dc0",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7913",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "95e563bd5db89bd17d283ec8274a56b62e90f4e704e2d699b6f4cdca87d88246",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 65,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"f78c54d9571f4aefa78c63d5557d5dc0\",\"collected_at\":\"2026-11-12T09:05:29.858027Z\",\"device_timestamp\":\"2026-11-12T09:05:29Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:29Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7913\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"95e563bd5db89bd17d283ec8274a56b62e90f4e704e2d699b6f4cdca87d88246\",\"raw_bytes\":547,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7913\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7913},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:30.556Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474330.1101642",
+        "timestamp": "2026-11-12T09:05:30.556+0000"
+      },
+      "sort": [
+        1794474330556
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "QdoBz6EBghhSO-txXSXR",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:30Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7915",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:30Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "548",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:30.708251Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7915",
+          "event_id": "9a9f5e9c8ab242279f64717dcc9faded",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7915",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "7e72aa6cccc1e094231c4895fe6e140687d7f422627fbc0d31bedbe92c58e9f4",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 66,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"9a9f5e9c8ab242279f64717dcc9faded\",\"collected_at\":\"2026-11-12T09:05:30.708251Z\",\"device_timestamp\":\"2026-11-12T09:05:30Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:30Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7915\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"7e72aa6cccc1e094231c4895fe6e140687d7f422627fbc0d31bedbe92c58e9f4\",\"raw_bytes\":548,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7915\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7915},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:32.558Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474332.1106482",
+        "timestamp": "2026-11-12T09:05:32.558+0000"
+      },
+      "sort": [
+        1794474332558
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "RNoBz6EBghhSO-txXSXR",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:34Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7919",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:34Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "547",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:34.519565Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7919",
+          "event_id": "076977b166b24da7bdf9fd42734a78cb",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7919",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "755a19a09b79a061075f17b194345b7dae3f3fe43c8f4a511880cb6ca0264138",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 69,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"076977b166b24da7bdf9fd42734a78cb\",\"collected_at\":\"2026-11-12T09:05:34.519565Z\",\"device_timestamp\":\"2026-11-12T09:05:34Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:34Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7919\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"755a19a09b79a061075f17b194345b7dae3f3fe43c8f4a511880cb6ca0264138\",\"raw_bytes\":547,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7919\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7919},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:34.565Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474334.1113157",
+        "timestamp": "2026-11-12T09:05:34.565+0000"
+      },
+      "sort": [
+        1794474334565
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "QtoBz6EBghhSO-txXSXR",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:32Z",
+          "device_event_type": "motion_detected",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7916",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_detected",
+          "payload": {
+            "uptime_ms": "59697754",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:32Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "395",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:32.960793Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7916",
+          "event_id": "81ba78546c8e4e30b9ef4fe9a094116f",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7916",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "9b5b4a1b4729f5bdd0025e8e28bd22c56b2352a0cec426de5cba8aa643c381d9",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 67,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"81ba78546c8e4e30b9ef4fe9a094116f\",\"collected_at\":\"2026-11-12T09:05:32.960793Z\",\"device_timestamp\":\"2026-11-12T09:05:32Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:32Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_detected\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7916\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59697754,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"9b5b4a1b4729f5bdd0025e8e28bd22c56b2352a0cec426de5cba8aa643c381d9\",\"raw_bytes\":395,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7916\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_detected\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7916},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:34.565Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474334.1108915",
+        "timestamp": "2026-11-12T09:05:34.565+0000"
+      },
+      "sort": [
+        1794474334565
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "Q9oBz6EBghhSO-txXSXR",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:34Z",
+          "device_event_type": "motion_cleared",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7918",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_cleared",
+          "payload": {
+            "uptime_ms": "59699294",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:34Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "394",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:34.394155Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7918",
+          "event_id": "249941ec7b2b44b6bcfe1c3f1f1e4cdc",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7918",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "1b2f941ebc661bfe7723e31e6e5b70385db474dc76cdc1ec7691fa67a03c729d",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 68,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"249941ec7b2b44b6bcfe1c3f1f1e4cdc\",\"collected_at\":\"2026-11-12T09:05:34.394155Z\",\"device_timestamp\":\"2026-11-12T09:05:34Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:34Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_cleared\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7918\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59699294,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"1b2f941ebc661bfe7723e31e6e5b70385db474dc76cdc1ec7691fa67a03c729d\",\"raw_bytes\":394,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7918\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_cleared\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7918},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:34.565Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474334.1111038",
+        "timestamp": "2026-11-12T09:05:34.565+0000"
+      },
+      "sort": [
+        1794474334565
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "RdoBz6EBghhSO-txYSW4",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:32Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7917",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:32Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "546",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:33.069783Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7917",
+          "event_id": "c8923cde856e44aaa9f6008ebe605d61",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7917",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "2e469907d1a37a73dbe4f0b0a0ac761fcaadb857782d85f6a71c83ec00ceb4ef",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 70,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"c8923cde856e44aaa9f6008ebe605d61\",\"collected_at\":\"2026-11-12T09:05:33.069783Z\",\"device_timestamp\":\"2026-11-12T09:05:32Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:32Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7917\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"2e469907d1a37a73dbe4f0b0a0ac761fcaadb857782d85f6a71c83ec00ceb4ef\",\"raw_bytes\":546,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7917\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7917},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:34.565Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474334.1115578",
+        "timestamp": "2026-11-12T09:05:34.565+0000"
+      },
+      "sort": [
+        1794474334565
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "RtoBz6EBghhSO-txbSVy",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:37Z",
+          "device_event_type": "motion_detected",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7920",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_detected",
+          "payload": {
+            "uptime_ms": "59702265",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:37Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "395",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:37.466388Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7920",
+          "event_id": "3f46daab1d384e99961da865b825f96f",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7920",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "ab3f9a5a1b6695eb4dcf13f72527015ab78f817d9ba38937f84ae5d0bc0fa8c2",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 71,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"3f46daab1d384e99961da865b825f96f\",\"collected_at\":\"2026-11-12T09:05:37.466388Z\",\"device_timestamp\":\"2026-11-12T09:05:37Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:37Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_detected\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7920\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59702265,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"ab3f9a5a1b6695eb4dcf13f72527015ab78f817d9ba38937f84ae5d0bc0fa8c2\",\"raw_bytes\":395,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7920\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_detected\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7920},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:38.570Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474338.1117997",
+        "timestamp": "2026-11-12T09:05:38.570+0000"
+      },
+      "sort": [
+        1794474338570
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "R9oBz6EBghhSO-txbSVy",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:37Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7921",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:37Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "546",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:37.615457Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7921",
+          "event_id": "8e19d1a488b847d08a57b6ecc483c41b",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7921",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "0e30745efb16a668733817b38e7e80bcac9df4a3fb5a180c0c411362bccc8d4d",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 72,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"8e19d1a488b847d08a57b6ecc483c41b\",\"collected_at\":\"2026-11-12T09:05:37.615457Z\",\"device_timestamp\":\"2026-11-12T09:05:37Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:37Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7921\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"0e30745efb16a668733817b38e7e80bcac9df4a3fb5a180c0c411362bccc8d4d\",\"raw_bytes\":546,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7921\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7921},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:38.570Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474338.1120120",
+        "timestamp": "2026-11-12T09:05:38.570+0000"
+      },
+      "sort": [
+        1794474338570
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "TdoBz6EBghhSO-txdSVD",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:38Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7923",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:38Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "547",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:38.989551Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7923",
+          "event_id": "2a9bbac4c4da44e2a37b19ffcae09d63",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7923",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "a3007cc9cd82c9c54b392ccfd5a22ba92cdb502b7979cc379d7933f87278dfe9",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 74,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"2a9bbac4c4da44e2a37b19ffcae09d63\",\"collected_at\":\"2026-11-12T09:05:38.989551Z\",\"device_timestamp\":\"2026-11-12T09:05:38Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:38Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7923\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"a3007cc9cd82c9c54b392ccfd5a22ba92cdb502b7979cc379d7933f87278dfe9\",\"raw_bytes\":547,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7923\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7923},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:40.575Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474340.1127080",
+        "timestamp": "2026-11-12T09:05:40.575+0000"
+      },
+      "sort": [
+        1794474340575
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "TtoBz6EBghhSO-txeSUt",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:38Z",
+          "device_event_type": "motion_cleared",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7922",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_cleared",
+          "payload": {
+            "uptime_ms": "59703805",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:05:38Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "394",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:38.877084Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7922",
+          "event_id": "d5519b29d79b4ecdb0dafcde83b974cc",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7922",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "869ebd657efc9cfeae9c0ece1482a97154e9072040229f471dd6564f123dbf9e",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 73,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"d5519b29d79b4ecdb0dafcde83b974cc\",\"collected_at\":\"2026-11-12T09:05:38.877084Z\",\"device_timestamp\":\"2026-11-12T09:05:38Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:38Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_cleared\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7922\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59703805,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"869ebd657efc9cfeae9c0ece1482a97154e9072040229f471dd6564f123dbf9e\",\"raw_bytes\":394,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7922\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_cleared\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7922},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:40.575Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474340.1129501",
+        "timestamp": "2026-11-12T09:05:40.575+0000"
+      },
+      "sort": [
+        1794474340575
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "T9oBz6EBghhSO-txhCXk",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:40Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7925",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:40Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "548",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:40.846911Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7925",
+          "event_id": "8b334a83402c4592a3860155d36e3650",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7925",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "9257617f0626ca4ec2c6d554bde04806884476a97a45df0cca783ffb9ec01edc",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 75,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"8b334a83402c4592a3860155d36e3650\",\"collected_at\":\"2026-11-12T09:05:40.846911Z\",\"device_timestamp\":\"2026-11-12T09:05:40Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:40Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7925\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"9257617f0626ca4ec2c6d554bde04806884476a97a45df0cca783ffb9ec01edc\",\"raw_bytes\":548,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7925\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7925},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:42.576Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474342.1131620",
+        "timestamp": "2026-11-12T09:05:42.576+0000"
+      },
+      "sort": [
+        1794474342576
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "UNoBz6EBghhSO-txvyWM",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:05:50Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7927",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:05:50Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "548",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:05:50.799916Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7927",
+          "event_id": "5bfbbf1f13894518ba7fa83136b3e8d9",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7927",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "667071ac99403d17417a3b572ef458318276ac74408b94e55d6fab1993c47459",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 76,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"5bfbbf1f13894518ba7fa83136b3e8d9\",\"collected_at\":\"2026-11-12T09:05:50.799916Z\",\"device_timestamp\":\"2026-11-12T09:05:50Z\",\"device_timestamp_utc\":\"2026-11-12T09:05:50Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7927\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"667071ac99403d17417a3b572ef458318276ac74408b94e55d6fab1993c47459\",\"raw_bytes\":548,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7927\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7927},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:05:52.582Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474352.1134053",
+        "timestamp": "2026-11-12T09:05:52.582+0000"
+      },
+      "sort": [
+        1794474352582
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "UdoBz6EBghhSO-tx2iXX",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:00Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7929",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "manual",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:00Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "548",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:00.891970Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7929",
+          "event_id": "5c8263989d3144408ddb01d63c2c6f1f",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7929",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "ac9a023aa42a918b9eec811492c494b3b025a56796e271a3af0ca683069f518e",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 77,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"5c8263989d3144408ddb01d63c2c6f1f\",\"collected_at\":\"2026-11-12T09:06:00.891970Z\",\"device_timestamp\":\"2026-11-12T09:06:00Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:00Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7929\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"manual\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"ac9a023aa42a918b9eec811492c494b3b025a56796e271a3af0ca683069f518e\",\"raw_bytes\":548,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7929\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7929},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:02.602Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474362.1136486",
+        "timestamp": "2026-11-12T09:06:02.602+0000"
+      },
+      "sort": [
+        1794474362602
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "UtoBz6EBghhSO-tx2iXX",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:04Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7931",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:04Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "545",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:04.994922Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7931",
+          "event_id": "252fce5dcc8e4224818abc26c6295255",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7931",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "49a1a620d41026e45916b140ab48935ebb3effd87c10f31126fee3b0c2327c6e",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 79,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"252fce5dcc8e4224818abc26c6295255\",\"collected_at\":\"2026-11-12T09:06:04.994922Z\",\"device_timestamp\":\"2026-11-12T09:06:04Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:04Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7931\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"49a1a620d41026e45916b140ab48935ebb3effd87c10f31126fee3b0c2327c6e\",\"raw_bytes\":545,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7931\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7931},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:06.603Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474366.1138919",
+        "timestamp": "2026-11-12T09:06:06.603+0000"
+      },
+      "sort": [
+        1794474366603
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "VNoBz6EBghhSO-tx3iXD",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:06Z",
+          "device_event_type": "motion_detected",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7932",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_detected",
+          "payload": {
+            "uptime_ms": "59731274",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:06:06Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "395",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:06.445770Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7932",
+          "event_id": "5b3b8b1a043444a9972ad6fd812b2148",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7932",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "7113806312db5d170f354f874621bc280b2fa95f4f7934b725f97efc17dff045",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 80,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"5b3b8b1a043444a9972ad6fd812b2148\",\"collected_at\":\"2026-11-12T09:06:06.445770Z\",\"device_timestamp\":\"2026-11-12T09:06:06Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:06Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_detected\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7932\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59731274,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"7113806312db5d170f354f874621bc280b2fa95f4f7934b725f97efc17dff045\",\"raw_bytes\":395,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7932\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_detected\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7932},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:06.603Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474366.1143751",
+        "timestamp": "2026-11-12T09:06:06.603+0000"
+      },
+      "sort": [
+        1794474366603
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "U9oBz6EBghhSO-tx3iXD",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:06Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7933",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "true",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:06Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "544",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:06.550940Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7933",
+          "event_id": "62c099a1f09a43469f0732bbcb2d46cf",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7933",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "ede0b77755a581c6814c44c926da9d2515596cc9ae7e318efb11b61ed7d7d5e0",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 78,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"62c099a1f09a43469f0732bbcb2d46cf\",\"collected_at\":\"2026-11-12T09:06:06.550940Z\",\"device_timestamp\":\"2026-11-12T09:06:06Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:06Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7933\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":false,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"ede0b77755a581c6814c44c926da9d2515596cc9ae7e318efb11b61ed7d7d5e0\",\"raw_bytes\":544,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7933\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7933},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:06.604Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474366.1141336",
+        "timestamp": "2026-11-12T09:06:06.604+0000"
+      },
+      "sort": [
+        1794474366604
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "VtoBz6EBghhSO-tx4iWq",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:07Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7935",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "true",
+            "light": "true",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:07Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "543",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:07.469638Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7935",
+          "event_id": "91e839aef7ff49e49ebb94458173094e",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7935",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "d6c065bf5522df7ff94f8f2ce3346f450ae58e99f6957dde2ab8dd99305dc9cd",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 82,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"91e839aef7ff49e49ebb94458173094e\",\"collected_at\":\"2026-11-12T09:06:07.469638Z\",\"device_timestamp\":\"2026-11-12T09:06:07Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:07Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7935\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":true,\"light\":true,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"d6c065bf5522df7ff94f8f2ce3346f450ae58e99f6957dde2ab8dd99305dc9cd\",\"raw_bytes\":543,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7935\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7935},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:08.605Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474368.1147977",
+        "timestamp": "2026-11-12T09:06:08.605+0000"
+      },
+      "sort": [
+        1794474368605
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "V9oBz6EBghhSO-tx4iWq",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:07Z",
+          "device_event_type": "motion_cleared",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7936",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "motion_cleared",
+          "payload": {
+            "uptime_ms": "59732814",
+            "sensor": "HC-SR501"
+          },
+          "device_timestamp": "2026-11-12T09:06:07Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "394",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:07.914981Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7936",
+          "event_id": "7d441885c40e43cf89b56a0080713717",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7936",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "6d10c99a9b76084d274bccca5b7560ed4e14c02ca1314e7f8235c325642b822c",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 83,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"7d441885c40e43cf89b56a0080713717\",\"collected_at\":\"2026-11-12T09:06:07.914981Z\",\"device_timestamp\":\"2026-11-12T09:06:07Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:07Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"motion_cleared\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7936\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59732814,\"sensor\":\"HC-SR501\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"6d10c99a9b76084d274bccca5b7560ed4e14c02ca1314e7f8235c325642b822c\",\"raw_bytes\":394,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7936\",\"validation_status\":\"valid\",\"device_event_type\":\"motion_cleared\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7936},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:08.605Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474368.1150390",
+        "timestamp": "2026-11-12T09:06:08.605+0000"
+      },
+      "sort": [
+        1794474368605
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "VdoBz6EBghhSO-tx4iWq",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:06Z",
+          "device_event_type": "light_control",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7934",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "light_control",
+          "payload": {
+            "uptime_ms": "59732094",
+            "action": "ON"
+          },
+          "device_timestamp": "2026-11-12T09:06:06Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "387",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:07.271781Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7934",
+          "event_id": "13e8afb14a7044a9ac937e935a5a64b3",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7934",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "6953ff429d99b9cfaf5234795df85cda050a791e0f72a99150b3a3a3118d42b3",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 81,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"13e8afb14a7044a9ac937e935a5a64b3\",\"collected_at\":\"2026-11-12T09:06:07.271781Z\",\"device_timestamp\":\"2026-11-12T09:06:06Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:06Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"light_control\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7934\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59732094,\"action\":\"ON\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"6953ff429d99b9cfaf5234795df85cda050a791e0f72a99150b3a3a3118d42b3\",\"raw_bytes\":387,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7934\",\"validation_status\":\"valid\",\"device_event_type\":\"light_control\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7934},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:08.605Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474368.1145874",
+        "timestamp": "2026-11-12T09:06:08.605+0000"
+      },
+      "sort": [
+        1794474368605
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "WNoBz6EBghhSO-tx5iWS",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:07Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7937",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "false",
+            "light": "true",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:07Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "544",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:08.038967Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7937",
+          "event_id": "dfac12d4c3404298af4e9ba2bf141496",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7937",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "8d795b8876265d4a433149514c07aaf08c63b799489144788215871e6d739431",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 84,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"dfac12d4c3404298af4e9ba2bf141496\",\"collected_at\":\"2026-11-12T09:06:08.038967Z\",\"device_timestamp\":\"2026-11-12T09:06:07Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:07Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7937\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":true,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"8d795b8876265d4a433149514c07aaf08c63b799489144788215871e6d739431\",\"raw_bytes\":544,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7937\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7937},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:08.606Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474368.1152509",
+        "timestamp": "2026-11-12T09:06:08.606+0000"
+      },
+      "sort": [
+        1794474368606
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "WtoBz6EBghhSO-tx9iU5",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:10Z",
+          "device_event_type": "state",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7941",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "state",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "false",
+            "light": "false",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:10Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/state",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "545",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:11.148844Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7941",
+          "event_id": "fe98450bcd744211817feee18d9b96ea",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7941",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "e8953e38af9e682152d7e40346c0ed981fe740debf7ac2640e980c4c5bfb4baf",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 86,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"fe98450bcd744211817feee18d9b96ea\",\"collected_at\":\"2026-11-12T09:06:11.148844Z\",\"device_timestamp\":\"2026-11-12T09:06:10Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:10Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"state\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7941\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":false,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/state\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"e8953e38af9e682152d7e40346c0ed981fe740debf7ac2640e980c4c5bfb4baf\",\"raw_bytes\":545,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7941\",\"validation_status\":\"valid\",\"device_event_type\":\"state\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7941},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:12.607Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474372.1157029",
+        "timestamp": "2026-11-12T09:06:12.607+0000"
+      },
+      "sort": [
+        1794474372607
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "W9oBz6EBghhSO-tx9iU5",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:10Z",
+          "device_event_type": "health",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7939",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "health",
+          "payload": {
+            "pir_warmup": "false",
+            "light_mode": "auto",
+            "motion": "false",
+            "light": "true",
+            "sensor": "true",
+            "state_basis": "gpio_output_not_physical_feedback",
+            "selected": "1",
+            "gesture": "LEFT",
+            "fans": [
+              false,
+              false
+            ]
+          },
+          "device_timestamp": "2026-11-12T09:06:10Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/telemetry",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "545",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:10.818576Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7939",
+          "event_id": "d5c9a441c76d45af9dca2bcac3e83f3e",
+          "device_source": "system",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7939",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "3b9daf42aaedf20f3f5139e00153d7ab4d33fd270df7613cd6c7fd3c438d7ea8",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 87,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"d5c9a441c76d45af9dca2bcac3e83f3e\",\"collected_at\":\"2026-11-12T09:06:10.818576Z\",\"device_timestamp\":\"2026-11-12T09:06:10Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:10Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"health\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7939\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"state_basis\":\"gpio_output_not_physical_feedback\",\"pir_warmup\":false,\"gesture\":\"LEFT\",\"fans\":[false,false],\"motion\":false,\"light\":true,\"selected\":1,\"light_mode\":\"auto\",\"sensor\":true},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/telemetry\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"3b9daf42aaedf20f3f5139e00153d7ab4d33fd270df7613cd6c7fd3c438d7ea8\",\"raw_bytes\":545,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7939\",\"validation_status\":\"valid\",\"device_event_type\":\"health\",\"device_result\":\"success\",\"device_source\":\"system\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7939},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:12.607Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474372.1159446",
+        "timestamp": "2026-11-12T09:06:12.607+0000"
+      },
+      "sort": [
+        1794474372607
+      ]
+    },
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.12",
+      "_id": "WdoBz6EBghhSO-tx8iVK",
+      "_score": null,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "device_timestamp_utc": "2026-11-12T09:06:10Z",
+          "device_event_type": "light_control",
+          "duplicate_observed": "false",
+          "mqtt_retained": "false",
+          "source": "device",
+          "device_metadata": {
+            "sequence": "7940",
+            "boot_id": "6f731a5903c0a0b8315ea4a5"
+          },
+          "schema_version": "1",
+          "result": "success",
+          "event_type": "light_control",
+          "payload": {
+            "uptime_ms": "59735814",
+            "action": "OFF"
+          },
+          "device_timestamp": "2026-11-12T09:06:10Z",
+          "mqtt_topic": "lab/devices/esp32-s3-01/events",
+          "identity_basis": "topic_acl_namespace",
+          "raw_bytes": "388",
+          "device_id": "esp32-s3-01",
+          "device_timestamp_trusted": "false",
+          "simulated": "false",
+          "collected_at": "2026-11-12T09:06:11.031081Z",
+          "correlation_id_origin": "preserved",
+          "device_event_id": "6f731a5903c0a0b8315ea4a5-7940",
+          "event_id": "935084aa69a64409bb82f466bb760d0d",
+          "device_source": "pir",
+          "correlation_id": "6f731a5903c0a0b8315ea4a5-7940",
+          "validation_errors": [],
+          "mqtt_qos": "1",
+          "validation_status": "valid",
+          "raw_sha256": "bbf128299a34c6d3f6d401fce2a3b1ab6f25b39ddc15d31698c600a5e5b43834",
+          "device_result": "success"
+        },
+        "rule": {
+          "firedtimes": 85,
+          "mail": false,
+          "level": 3,
+          "description": "IoT operational telemetry for evidence correlation; not an attack finding",
+          "groups": [
+            "hybrid_iot",
+            "iot_telemetry"
+          ],
+          "id": "110180"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"schema_version\":1,\"event_id\":\"935084aa69a64409bb82f466bb760d0d\",\"collected_at\":\"2026-11-12T09:06:11.031081Z\",\"device_timestamp\":\"2026-11-12T09:06:10Z\",\"device_timestamp_utc\":\"2026-11-12T09:06:10Z\",\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"device\",\"event_type\":\"light_control\",\"result\":\"success\",\"correlation_id\":\"6f731a5903c0a0b8315ea4a5-7940\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"uptime_ms\":59735814,\"action\":\"OFF\"},\"validation_errors\":[],\"mqtt_topic\":\"lab/devices/esp32-s3-01/events\",\"mqtt_qos\":1,\"mqtt_retained\":false,\"identity_basis\":\"topic_acl_namespace\",\"raw_sha256\":\"bbf128299a34c6d3f6d401fce2a3b1ab6f25b39ddc15d31698c600a5e5b43834\",\"raw_bytes\":388,\"device_event_id\":\"6f731a5903c0a0b8315ea4a5-7940\",\"validation_status\":\"valid\",\"device_event_type\":\"light_control\",\"device_result\":\"success\",\"device_source\":\"pir\",\"device_metadata\":{\"boot_id\":\"6f731a5903c0a0b8315ea4a5\",\"sequence\":7940},\"duplicate_observed\":false}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-12T09:06:12.608Z",
+        "location": "/iot/events.ndjson",
+        "id": "1794474372.1154924",
+        "timestamp": "2026-11-12T09:06:12.608+0000"
+      },
+      "sort": [
+        1794474372608
+      ]
+    }
+  ]
+}

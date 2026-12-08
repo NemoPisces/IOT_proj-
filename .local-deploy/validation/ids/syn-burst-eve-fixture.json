@@ -1,0 +1,24 @@
+{
+  "timestamp": "2023-11-14T22:13:20.190000+0000",
+  "flow_id": 253095256215623,
+  "pcap_cnt": 20,
+  "event_type": "alert",
+  "src_ip": "192.0.2.10",
+  "src_port": 30019,
+  "dest_ip": "172.18.0.4",
+  "dest_port": 8883,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "community_id": "1:nuEoNiQZOaqYjw46bVmEhvpCurY=",
+  "alert": {
+    "action": "allowed",
+    "gid": 1,
+    "signature_id": 2000001,
+    "rev": 1,
+    "signature": "IOT MQTT connection SYN burst - investigate availability",
+    "category": "Attempted Denial of Service",
+    "severity": 2
+  },
+  "direction": "to_server"
+}

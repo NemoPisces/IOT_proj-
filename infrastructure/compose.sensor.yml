@@ -1,0 +1,27 @@
+# Standalone sensor project: never recreates the application broker.
+name: hybrid-iot-sensor
+services:
+  suricata:
+    image: jasonish/suricata:8.0@sha256:d5a3a1785299ab40918d465e54fedf8e3afeeedba76bb64b0cc74dbc20bda2c3
+    network_mode: "container:${BROKER_CONTAINER_ID:?Set the verified running broker ID}"
+    entrypoint: ["/usr/bin/suricata"]
+    # Docker veth captures contain pre-offload checksums. This is sensor-only.
+    command: ["-c", "/config/suricata.yaml", "--pcap=eth0", "--runmode", "single", "-k", "none"]
+    cap_drop: [ALL]
+    cap_add: [NET_RAW]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 384m
+    cpus: 1.0
+    restart: unless-stopped
+    stop_grace_period: 20s
+    volumes:
+      - ./suricata:/config:ro
+      - ../detections/suricata:/rules:ro
+      - ../evidence/local/phase5/live:/var/log/suricata
+    logging:
+      driver: local
+      options:
+        max-size: "3m"
+        max-file: "2"

@@ -1,0 +1,81 @@
+{
+  "gateway_source_deployed": true,
+  "policy": {
+    "id": "b57266f520a049e8a15618adf283ce78",
+    "status": "restored_software_verified",
+    "armed_at": 1794474056.4648445,
+    "expires": 1794475856.4648447,
+    "operator": "user-request-confirmed",
+    "baseline": {
+      "index": "wazuh-alerts-4.x-2026.11.12",
+      "document_id": "Cdr8zqEBghhSO-tx9CXT",
+      "event_id": "6f731a5903c0a0b8315ea4a5-7837",
+      "boot_id": "6f731a5903c0a0b8315ea4a5",
+      "observed": 1794474043.168614,
+      "light_mode": "auto",
+      "light": false,
+      "motion": false
+    },
+    "policy": "PIR auto lighting must remain enabled during this approved test",
+    "physical_baseline_verified": true,
+    "http_isolated": false,
+    "physical_baseline_verification_source": "operator_observation",
+    "observations": [
+      {
+        "index": "wazuh-alerts-4.x-2026.11.12",
+        "document_id": "eNoEz6EBghhSO-txZyVS",
+        "event_id": "6f731a5903c0a0b8315ea4a5-7984",
+        "boot_id": "6f731a5903c0a0b8315ea4a5",
+        "observed": 1794474531.310894,
+        "light_mode": "manual",
+        "light": false,
+        "motion": true
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.12",
+        "document_id": "iNoEz6EBghhSO-txdiX5",
+        "event_id": "6f731a5903c0a0b8315ea4a5-7995",
+        "boot_id": "6f731a5903c0a0b8315ea4a5",
+        "observed": 1794474535.408704,
+        "light_mode": "manual",
+        "light": false,
+        "motion": true
+      }
+    ],
+    "physical_impact_verified_by_operator": "user-confirmed-observation",
+    "incident": "0ae5e3eab8354f6a8ddec2150bdfef9f",
+    "recovery_command_id": "37a54edc0c2c416989a6a3ae930cea6b",
+    "physical_recovery_verified_by_operator": "abc"
+  },
+  "monitor_error": null,
+  "light_policy_error": null,
+  "current_rule_110200_count": {
+    "value": 1,
+    "relation": "eq"
+  },
+  "live_attack_executed_by_codex": false,
+  "hardware_e2e": "VERIFIED_ANALYST_APPROVED_RECOVERY_AND_POST_RESPONSE_HOLD",
+  "offline_tests": "187 passed",
+  "offline_wazuh_contracts": "9 passed; no fixtures inserted into live monitored inputs",
+  "live_case": "0ae5e3eab8354f6a8ddec2150bdfef9f",
+  "alert_rule": "110200",
+  "alert_time_utc": "2026-11-12T09:09:02.785Z",
+  "ai_recovery_branch": "NOT_VERIFIED; model summaries failed precision validation and did not propose recovery",
+  "physical_recovery_confirmation": "user_confirmed",
+  "final_case_status": "closed",
+  "hold_retest": {
+    "blocked": 2,
+    "forwarded_in_query": 0,
+    "device_executed_in_query": 0
+  },
+  "limitations": [
+    "Direct ESP32 HTTP not isolated",
+    "GPIO state not independent physical feedback",
+    "CPU model latency 224-236 seconds; inaccurate narrative remains rejected"
+  ],
+  "latest_agent_result": {
+    "backend": "deterministic_fallback",
+    "fallback_reason": "local_model_unavailable_or_timeout",
+    "duration_seconds": 300.005
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__CSRF_TOKEN__"><title>IoT Security · Điều tra & phản hồi</title>
+<link rel="stylesheet" href="/style.css"><script src="/physical01.js" defer></script></head>
+<body class="defender-console">
+<header><div><p class="eyebrow">HYBRID IoT SECURITY · BLUE-TEAM CONSOLE</p>
+<h1>Trung tâm điều hành IoT</h1>
+<p class="subtitle">Theo dõi từng sự cố từ phát hiện đến phản hồi và xác minh kết quả.</p></div>
+<nav><a href="/">Tổng quan</a><a href="/defender" aria-current="page">Điều tra & phản hồi</a><a href="https://127.0.0.1:8443" target="_blank" rel="noopener">Wazuh ↗</a></nav></header>
+<main>
+<section class="console-intro"><div><span class="live-indicator" id="monitor-pill">Đang kết nối</span><span class="mode-label">Chế độ hiện tại: tự động điều tra · phê duyệt trước thay đổi</span></div><button id="toggle-notifications" aria-pressed="true">Thông báo: Bật</button></section>
+<div class="system-chain" aria-label="Vai trò các thành phần"><span><b>Suricata</b> Quan sát mạng</span><span><b>Wazuh</b> Thu log & phát hiện</span><span><b>AI Agent</b> Phân tích & đề xuất</span><span><b>SOAR</b> Thực thi được phép</span><span><b>ESP32</b> Trạng thái & kiểm chứng</span></div>
+<section class="toolbar panel" aria-label="Điều khiển">
+<div><strong>Thiết bị esp32-s3-01</strong>
+<div class="status" id="device-state">Đang tải…</div></div>
+<button id="sync" class="primary">Cập nhật cảnh báo</button>
+<button id="restore" class="quiet" hidden>Khôi phục lab cũ</button>
+</section>
+<div id="message" role="status" aria-live="polite">Đang tải trạng thái…</div>
+<section class="panel surveillance"><div class="section-heading"><div><p class="eyebrow">GIÁM SÁT AN NINH · 24 GIỜ</p><h2>Cảnh báo &amp; tình trạng hệ thống</h2></div><span id="metrics-updated" class="muted">Đang lấy số liệu…</span></div>
+<div id="monitor-metrics" class="security-metrics" aria-live="polite"></div>
+<p class="muted">Số bản ghi cảnh báo, không phải số cuộc tấn công. Nhật ký hoạt động, audit và kiểm tra thử không cộng vào các thẻ cảnh báo.</p>
+<h3>Cảnh báo gần nhất</h3><div id="alert-feed" class="table-scroll">Đang truy vấn Wazuh…</div>
+<details><summary>Nguồn dữ liệu và chi tiết kỹ thuật</summary><div id="observability">Đang lấy dữ liệu…</div></details></section>
+<section class="panel journey-panel" aria-labelledby="journey-title"><div class="section-heading"><div><p class="eyebrow">TIẾN TRÌNH SỰ CỐ ĐANG CHỌN</p><h2 id="journey-title">Chọn một sự cố để theo dõi</h2><p id="journey-meta" class="muted">Mỗi bước chỉ xác nhận khi có bằng chứng tương ứng.</p></div><span id="journey-result" class="badge neutral">Chưa có kết quả</span></div><div id="journey-steps" class="journey-grid"></div><p id="journey-next" class="next-step">Đang lấy dữ liệu…</p><p id="scope-notice" class="scope-notice"></p></section>
+
+<div class="workspace">
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">GHI NHẬN</p><h2>Danh sách sự cố</h2></div></div>
+<label for="case-scope">Hiển thị sự cố</label><select id="case-scope"><option value="current">Sự cố hiện tại · 24 giờ</option><option value="history">Cả lịch sử dự án</option></select>
+<div id="incidents"><p class="muted">Chưa có sự cố. Bấm “Cập nhật cảnh báo” để lấy hồ sơ mới.</p></div>
+</section>
+<section class="panel"><div class="section-heading"><div><p class="eyebrow">ĐIỀU TRA</p><h2>Nhận định của AI Agent</h2></div><span id="inc-badge" class="badge neutral">CHƯA CHỌN</span></div>
+<details class="case-details"><summary>Đối chiếu trạng thái chi tiết</summary><div id="case-progress"></div></details>
+<div id="ai-report"><p class="muted">Chọn một sự cố để xem phân tích hoặc yêu cầu AI đọc bằng chứng.</p></div>
+<div class="response-heading"><p class="eyebrow">QUYẾT ĐỊNH & PHẢN HỒI</p><h3>Thao tác SOAR</h3></div><div class="actions">
+<button id="collect-network" disabled>Thu thập bằng chứng</button>
+<button id="analyze" disabled>Phân tích AI</button>
+<button id="contain" class="primary" disabled>Duyệt &amp; cách ly mục tiêu</button>
+<button id="close-review" class="quiet" disabled>Đóng điều tra</button>
+<button id="close" class="quiet" disabled>Khôi phục ACL &amp; đóng</button>
+</div>
+<p class="muted">AI đưa ra nhận định và đề xuất. Người vận hành phê duyệt trước khi SOAR thay đổi quyền truy cập. Thu thập bằng chứng không đồng nghĩa đã chặn.</p>
+</section>
+</div>
+<section class="panel response-panel"><div class="section-heading"><div><p class="eyebrow">KẾT QUẢ XỬ LÝ</p><h2>SOAR đã làm gì?</h2></div><span class="badge neutral">Theo sự cố đang chọn</span></div><div id="soar-evidence">Chọn sự cố để xem kết quả xử lý.</div></section>
+<footer>Số liệu lấy từ Wazuh, Suricata và nhật ký SOAR. Phát hiện, phân tích, thay đổi chính sách và xác minh kết quả được hiển thị riêng.</footer>
+</main>
+<dialog id="consent-dialog"><form method="dialog"><p class="eyebrow" id="consent-eyebrow">PHÊ DUYỆT</p><h2 id="consent-title">Xác nhận thao tác</h2>
+<p id="consent-desc"></p>
+<label for="operator">Tên người phê duyệt</label><input id="operator" maxlength="80" placeholder="Ví dụ: demo-analyst" autocomplete="off">
+<div id="analyst-reason-field" hidden><label for="analyst-reason">Lý do analyst quyết định khôi phục (20–300 ký tự)</label><input id="analyst-reason" minlength="20" maxlength="300" autocomplete="off"></div>
+<label class="consent"><input id="consent" type="checkbox">Tôi phê duyệt thao tác này cho đúng incident đang chọn.</label>
+<div class="dialog-actions"><button value="cancel">Hủy</button><button id="confirm" type="button" class="primary" disabled>Phê duyệt &amp; thực hiện</button></div>
+</form></dialog>
+<section id="toast-stack" class="toast-stack" aria-label="Thông báo kết quả" aria-live="polite" aria-relevant="additions"></section>
+</body></html>

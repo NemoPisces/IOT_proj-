@@ -1,0 +1,50 @@
+[
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "_6ary6EBoinSTfV9HTGk",
+    "timestamp": "2026-11-11T17:32:28.250+0000",
+    "event_type": "network_collection_completed"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "-6aqy6EBoinSTfV9xzGz",
+    "timestamp": "2026-11-11T17:32:08.149+0000",
+    "event_type": "network_collection_completed"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "-aaqy6EBoinSTfV9xzGz",
+    "timestamp": "2026-11-11T17:32:08.148+0000",
+    "event_type": "agent_readonly_response_accepted"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "uqamy6EBoinSTfV9YjGC",
+    "timestamp": "2026-11-11T17:27:11.955+0000",
+    "event_type": "network_collection_completed"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "uKamy6EBoinSTfV9YjGC",
+    "timestamp": "2026-11-11T17:27:11.954+0000",
+    "event_type": "agent_readonly_response_accepted"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "Uaahy6EBoinSTfV9PTHn",
+    "timestamp": "2026-11-11T17:21:41.690+0000",
+    "event_type": "network_collection_completed"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "T6ahy6EBoinSTfV9PTHn",
+    "timestamp": "2026-11-11T17:21:39.688+0000",
+    "event_type": "agent_readonly_response_accepted"
+  },
+  {
+    "index": "wazuh-alerts-4.x-2026.11.11",
+    "document_id": "H6aOy6EBoinSTfV9kC_A",
+    "timestamp": "2026-11-11T17:01:17.758+0000",
+    "event_type": "network_collection_completed"
+  }
+]

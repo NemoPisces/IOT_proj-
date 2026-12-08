@@ -1,0 +1,145 @@
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 9,
+    "successful": 9,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 2,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": [
+      {
+        "_index": "wazuh-alerts-4.x-2026.11.12",
+        "_id": "N9oTz6EBghhSO-txdyaI",
+        "_score": null,
+        "_source": {
+          "agent": {
+            "name": "wazuh.manager",
+            "id": "000"
+          },
+          "manager": {
+            "name": "wazuh.manager"
+          },
+          "data": {
+            "device_timestamp_utc": "null",
+            "device_id": "esp32-s3-01",
+            "device_timestamp_trusted": "false",
+            "simulated": "false",
+            "source": "command_gateway",
+            "collected_at": "2026-11-12T09:25:19.178593Z",
+            "schema_version": "1",
+            "result": "denied",
+            "correlation_id_origin": "preserved",
+            "event_id": "fbb843b41aef46f2b9d32572b7700997",
+            "event_type": "gateway_request_rejected",
+            "payload": {
+              "reason": "light_protection_hold",
+              "mqtt_dup": "false",
+              "actor_id": "node-red",
+              "identity_basis": "mqtt_acl_request_topic",
+              "request_sha256": "0aa41891d7e7fadbb265fe16fa7c0c8024168d3b5c252f688c7f98cbc1bf09e5"
+            },
+            "device_timestamp": "null",
+            "correlation_id": "182164697e954bf18c1280c6d494cc80-mode",
+            "validation_errors": [],
+            "identity_basis": "mqtt_acl_request_topic"
+          },
+          "rule": {
+            "firedtimes": 1,
+            "mail": false,
+            "level": 5,
+            "description": "Gateway request rejected: light_protection_hold; malicious intent unconfirmed",
+            "groups": [
+              "hybrid_iot",
+              "gateway_policy"
+            ],
+            "id": "110191"
+          },
+          "decoder": {
+            "name": "json"
+          },
+          "full_log": "{\"schema_version\":1,\"event_id\":\"fbb843b41aef46f2b9d32572b7700997\",\"collected_at\":\"2026-11-12T09:25:19.178593Z\",\"device_timestamp\":null,\"device_timestamp_utc\":null,\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"command_gateway\",\"event_type\":\"gateway_request_rejected\",\"result\":\"denied\",\"correlation_id\":\"182164697e954bf18c1280c6d494cc80-mode\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"identity_basis\":\"mqtt_acl_request_topic\",\"request_sha256\":\"0aa41891d7e7fadbb265fe16fa7c0c8024168d3b5c252f688c7f98cbc1bf09e5\",\"mqtt_dup\":false,\"reason\":\"light_protection_hold\"},\"validation_errors\":[],\"identity_basis\":\"mqtt_acl_request_topic\"}",
+          "input": {
+            "type": "log"
+          },
+          "@timestamp": "2026-11-12T09:25:19.658Z",
+          "location": "/gateway/events.ndjson",
+          "id": "1794475519.1626431",
+          "timestamp": "2026-11-12T09:25:19.658+0000"
+        },
+        "sort": [
+          1794475519658
+        ]
+      },
+      {
+        "_index": "wazuh-alerts-4.x-2026.11.12",
+        "_id": "PdoTz6EBghhSO-txfyZb",
+        "_score": null,
+        "_source": {
+          "agent": {
+            "name": "wazuh.manager",
+            "id": "000"
+          },
+          "manager": {
+            "name": "wazuh.manager"
+          },
+          "data": {
+            "device_timestamp_utc": "null",
+            "device_id": "esp32-s3-01",
+            "device_timestamp_trusted": "false",
+            "simulated": "false",
+            "source": "command_gateway",
+            "collected_at": "2026-11-12T09:25:21.178647Z",
+            "schema_version": "1",
+            "result": "denied",
+            "correlation_id_origin": "preserved",
+            "event_id": "06a95ef0650b44deb4f6295157ec144f",
+            "event_type": "gateway_request_rejected",
+            "payload": {
+              "reason": "light_protection_hold",
+              "mqtt_dup": "false",
+              "actor_id": "node-red",
+              "identity_basis": "mqtt_acl_request_topic",
+              "request_sha256": "758c2031d679d04b47cd44b7d6b36c559cff9daa231198c418cd3ef5f40628bb"
+            },
+            "device_timestamp": "null",
+            "correlation_id": "182164697e954bf18c1280c6d494cc80-off",
+            "validation_errors": [],
+            "identity_basis": "mqtt_acl_request_topic"
+          },
+          "rule": {
+            "firedtimes": 2,
+            "mail": false,
+            "level": 5,
+            "description": "Gateway request rejected: light_protection_hold; malicious intent unconfirmed",
+            "groups": [
+              "hybrid_iot",
+              "gateway_policy"
+            ],
+            "id": "110191"
+          },
+          "decoder": {
+            "name": "json"
+          },
+          "full_log": "{\"schema_version\":1,\"event_id\":\"06a95ef0650b44deb4f6295157ec144f\",\"collected_at\":\"2026-11-12T09:25:21.178647Z\",\"device_timestamp\":null,\"device_timestamp_utc\":null,\"device_timestamp_trusted\":false,\"device_id\":\"esp32-s3-01\",\"source\":\"command_gateway\",\"event_type\":\"gateway_request_rejected\",\"result\":\"denied\",\"correlation_id\":\"182164697e954bf18c1280c6d494cc80-off\",\"correlation_id_origin\":\"preserved\",\"simulated\":false,\"payload\":{\"actor_id\":\"node-red\",\"identity_basis\":\"mqtt_acl_request_topic\",\"request_sha256\":\"758c2031d679d04b47cd44b7d6b36c559cff9daa231198c418cd3ef5f40628bb\",\"mqtt_dup\":false,\"reason\":\"light_protection_hold\"},\"validation_errors\":[],\"identity_basis\":\"mqtt_acl_request_topic\"}",
+          "input": {
+            "type": "log"
+          },
+          "@timestamp": "2026-11-12T09:25:21.661Z",
+          "location": "/gateway/events.ndjson",
+          "id": "1794475521.1639480",
+          "timestamp": "2026-11-12T09:25:21.661+0000"
+        },
+        "sort": [
+          1794475521661
+        ]
+      }
+    ]
+  }
+}

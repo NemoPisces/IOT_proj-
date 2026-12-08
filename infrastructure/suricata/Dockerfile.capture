@@ -1,0 +1,6 @@
+FROM debian:bookworm-slim
+# Capture only; IDS configuration follows verified visibility.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends tcpdump iproute2 coreutils \
+    && rm -rf /var/lib/apt/lists/*
+ENTRYPOINT ["tcpdump"]

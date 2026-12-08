@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "event_id": "cb16dde726bf494aa9e1962a61bcfea6",
+  "collected_at": "2026-10-28T08:26:41.173512Z",
+  "device_timestamp": "2026-10-28T08:26:41.171243Z",
+  "device_timestamp_utc": "2026-10-28T08:26:41.171243Z",
+  "device_timestamp_trusted": false,
+  "device_id": "temperature-01",
+  "source": "simulator",
+  "event_type": "telemetry",
+  "result": "success",
+  "correlation_id": "6a83ced993cc4739a6bbb70066c9b9dd",
+  "correlation_id_origin": "preserved",
+  "simulated": true,
+  "payload": {
+    "health": "OK",
+    "battery_percent": 86.5,
+    "temperature_c": 26.19,
+    "humidity_percent": 53.08
+  },
+  "validation_errors": [],
+  "mqtt_topic": "lab/devices/temperature-01/telemetry",
+  "mqtt_qos": 1,
+  "mqtt_retained": false,
+  "identity_basis": "topic_acl_namespace",
+  "raw_sha256": "d3a8e10345bee63e4a89362607bf3a8d22c3f15e6b5e21add33522f041cebcd4",
+  "raw_bytes": 511,
+  "device_event_id": "6c9a5b81d3a841198a0196ca2bd20eb7",
+  "validation_status": "valid",
+  "device_event_type": "telemetry",
+  "device_result": "success",
+  "device_source": "simulator",
+  "device_metadata": {
+    "boot_id": "4439ea2dff8e4c878e4ef6998303fa8d",
+    "sequence": 15,
+    "mode": "normal",
+    "device_type": "temperature"
+  },
+  "duplicate_observed": false
+}

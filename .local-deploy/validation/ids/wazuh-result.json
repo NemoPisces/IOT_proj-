@@ -1,0 +1,12 @@
+{
+  "syn-burst": {
+    "expected_rule": "110170",
+    "matched": true,
+    "kind": "offline_logtest_not_live_alert"
+  },
+  "plaintext-command": {
+    "expected_rule": "110171",
+    "matched": true,
+    "kind": "offline_logtest_not_live_alert"
+  }
+}

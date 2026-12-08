@@ -1,0 +1,10 @@
+{
+  "device_type": "smart-plug",
+  "device_id": "plug-01",
+  "username": "plug-01",
+  "client_id": "plug-01",
+  "mode": "normal",
+  "interval_seconds": 3,
+  "heartbeat_seconds": 3,
+  "seed": 707
+}

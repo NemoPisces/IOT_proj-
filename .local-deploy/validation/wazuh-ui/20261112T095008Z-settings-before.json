@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "buildNum": {
+      "userValue": "414902"
+    },
+    "defaultIndex": {
+      "userValue": "wazuh-alerts-*"
+    },
+    "timeline:max_buckets": {
+      "userValue": 200000
+    },
+    "metaFields": {
+      "userValue": [
+        "_source",
+        "_index"
+      ]
+    },
+    "timepicker:timeDefaults": {
+      "userValue": "{\"from\":\"now-24h\",\"to\":\"now\"}"
+    },
+    "defaultRoute": {
+      "isOverridden": true,
+      "userValue": "/app/wz-home"
+    }
+  }
+}

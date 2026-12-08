@@ -1,0 +1,19 @@
+{
+  "status": {
+    "state_basis": "gpio_output_not_physical_feedback",
+    "pir_warmup": false,
+    "gesture": "NONE",
+    "fans": [
+      false,
+      false
+    ],
+    "motion": false,
+    "light": false,
+    "selected": 1,
+    "light_mode": "auto",
+    "sensor": true
+  },
+  "html_bytes": 13719,
+  "smart_home_ui": true,
+  "ui_matches_source": true
+}

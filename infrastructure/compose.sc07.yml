@@ -1,0 +1,119 @@
+name: hybrid-iot-sc07
+
+# Dedicated bridge with no link to the main IoT network. Only the broker's
+# host port is published, bound to the VMware NAT interface; masquerading is
+# disabled so the SC07 containers do not receive general outbound access.
+services:
+  sc07-broker:
+    image: eclipse-mosquitto:2.0.22@sha256:09b62ff32c2e7b64d4b431b9a89236073289b68db273de2b089edeb9b0d92b5c
+    container_name: sc07-broker
+    user: "1883:1883"
+    entrypoint: ["/bin/sh", "/opt/sc07-broker.sh"]
+    cap_drop: [ALL]
+    restart: unless-stopped
+    # Reachable from the Kali VM only through VMware's private NAT interface.
+    # Never bind the test broker to the Wi-Fi address or all host interfaces.
+    ports:
+      - "${SC07_BIND_IP:-192.168.42.1}:1883:1883"
+    networks: [sc07_net]
+    volumes:
+      - ./sc07/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./sc07/acl:/mosquitto/config/acl:ro
+      - ./sc07/secrets/password_file:/run/secrets/password_file:ro
+      - ./sc07/secrets/plug_password:/run/secrets/plug_password:ro
+      - ./sc07/broker.sh:/opt/sc07-broker.sh:ro
+      - sc07_broker_data:/mosquitto/data
+      - sc07_broker_logs:/mosquitto/log
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 16m
+    cpus: 0.2
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD-SHELL", "mosquitto_pub -h 127.0.0.1 -p 1883 -u plug-01 -P \"$(cat /run/secrets/plug_password)\" -t lab/devices/plug-01/healthcheck -m ready -q 0"]
+      interval: 2s
+      timeout: 1s
+      retries: 3
+      start_period: 3s
+    logging:
+      driver: local
+      options:
+        max-size: "2m"
+        max-file: "2"
+
+  sc07-plug:
+    image: hybrid-iot-simulator:phase2
+    build:
+      context: ../virtual-devices
+    container_name: sc07-plug
+    restart: unless-stopped
+    depends_on:
+      sc07-broker:
+        condition: service_healthy
+    command: ["--config", "/app/sc07/config.json"]
+    networks: [sc07_net]
+    environment:
+      MQTT_HOST: sc07-broker
+      MQTT_PORT: "1883"
+      MQTT_PASSWORD_FILE: /run/secrets/mqtt_password
+    volumes:
+      - ./sc07/secrets/plug_password:/run/secrets/mqtt_password:ro
+      - ./sc07/plug-config.json:/app/sc07/config.json:ro
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 64m
+    cpus: 0.2
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 5s
+    logging:
+      driver: local
+      options:
+        max-size: "2m"
+        max-file: "2"
+
+  sc07-load:
+    profiles: [load]
+    build:
+      context: ../sc07
+    image: hybrid-iot-sc07-load:1.0
+    container_name: sc07-load
+    depends_on:
+      sc07-broker:
+        condition: service_healthy
+    networks: [sc07_net]
+    environment:
+      SC07_MQTT_HOST: sc07-broker
+      SC07_MQTT_PORT: "1883"
+      SC07_PASSWORD_FILE: /run/secrets/mqtt_password
+      SC07_DURATION_SECONDS: "45"
+      SC07_CLIENT_LIMIT: "12"
+      SC07_RETAINED_TOPICS: "1300"
+      SC07_PAYLOAD_BYTES: "8000"
+      SC07_ACTIVE_TOPICS: "256"
+      SC07_ACTIVE_PUBLISH_LIMIT: "120000"
+    volumes:
+      - ./sc07/secrets/load_password:/run/secrets/mqtt_password:ro
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 48m
+    cpus: 2.0
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: "no"
+    stop_grace_period: 3s
+    logging:
+      driver: local
+      options:
+        max-size: "2m"
+        max-file: "2"
+
+networks:
+  sc07_net:
+    name: sc07_isolated_net
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_ip_masquerade: "false"
+
+volumes:
+  sc07_broker_data:
+  sc07_broker_logs:

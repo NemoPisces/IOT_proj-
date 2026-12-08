@@ -1,0 +1,98 @@
+{
+  "agent_model": {
+    "name": "qwen3:4b",
+    "installed": true,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7"
+  },
+  "created_utc": "2026-11-12T09:00:27.666337+00:00",
+  "mode": "read_only_defender_readiness",
+  "services": [
+    {
+      "name": "hybrid-iot-security-mosquitto-1",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "hybrid-iot-security-collector-1",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "hybrid-iot-security-command-gateway-1",
+      "running": true,
+      "health": "not_configured"
+    },
+    {
+      "name": "hybrid-iot-sensor-suricata-1",
+      "running": true,
+      "health": "not_configured"
+    },
+    {
+      "name": "hybrid-iot-siem-wazuh.manager-1",
+      "running": true,
+      "health": "not_configured"
+    },
+    {
+      "name": "hybrid-iot-siem-wazuh.indexer-1",
+      "running": true,
+      "health": "not_configured"
+    },
+    {
+      "name": "hybrid-iot-siem-wazuh.dashboard-1",
+      "running": true,
+      "health": "not_configured"
+    },
+    {
+      "name": "hybrid-iot-ai-ollama-1",
+      "running": true,
+      "health": "not_configured"
+    }
+  ],
+  "sensor_attached_to_actual_broker_namespace": true,
+  "gateway_wazuh_pipeline": {
+    "current_container_connection_event_indexed": true,
+    "proof_kind": "real_gateway_operational_event; not an attack",
+    "index": "wazuh-alerts-4.x-2026.11.12",
+    "document_id": "49r7zqEBghhSO-txHySF",
+    "timestamp": "2026-11-12T08:58:39.436+0000"
+  },
+  "siem_health": {
+    "analysisd_process_running": true,
+    "indexed_event_within_2_minutes": true
+  },
+  "monitor": {
+    "running": true,
+    "last_sync": "2026-11-12T09:00:19.152611+00:00",
+    "error": null,
+    "pending_analysis": 0,
+    "automatic_containment": false,
+    "queued_incidents": [],
+    "sensor_namespace": {
+      "broker_namespace": "net:[4026532458]",
+      "sensor_namespace_before": "net:[4026532458]",
+      "sensor_namespace": "net:[4026532458]",
+      "sensor_restarted": false,
+      "matches": true
+    },
+    "sensor_namespace_error": null,
+    "light_policy_error": null
+  },
+  "fresh_device_telemetry": true,
+  "firmware_source_matches_prepared_bundle": {
+    "main.py": true,
+    "mqtt_bridge.py": true,
+    "command_policy.py": true,
+    "web_ui.py": false
+  },
+  "ui_worktree_change_explicitly_allowed": true,
+  "ui_source_is_not_uploaded_by_this_check": true,
+  "firmware_source_sha256": {
+    "main.py": "dfda2c33c94bb239fdfba3aa88bb2f13fb8af199270dcbac9f9598ac79cfc3ae",
+    "mqtt_bridge.py": "9ddb2a415ec5e8b4cf80fb867f673a4a79e4763f022db82ecb17bc8aa32fe48c",
+    "command_policy.py": "ebf56f24111e7ea9642c4d0977b66df519224500b2775c56cf37cca86b66c16b",
+    "web_ui.py": "f85dd8d3195fb9328428356016e5179debc65241c4e8734fe60af0307036e087"
+  },
+  "kali_attack_tests": "NOT_RUN",
+  "no_actuator_command_sent": true,
+  "ready_for_kali_test": true
+}

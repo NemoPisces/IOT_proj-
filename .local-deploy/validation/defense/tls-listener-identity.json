@@ -1,0 +1,8 @@
+{
+  "tls_verified": true,
+  "supplied_client_id": "identity-validation-742724b629844f83b78b793649390615",
+  "authenticated_user": "healthcheck",
+  "broker_logged_client_id": "healthcheck",
+  "no_publish_or_subscribe": true,
+  "connection_record": "2026-11-11T18:03:40Z: New client connected from 172.18.0.1:53960 as healthcheck (p5, c1, k20, u'healthcheck')."
+}

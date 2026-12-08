@@ -1,0 +1,3 @@
+services:
+  collector:
+    image: hybrid-iot-handoff-collector:20261112

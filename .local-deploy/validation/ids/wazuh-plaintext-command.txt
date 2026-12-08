@@ -1,0 +1,40 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"timestamp": "2023-11-14T22:13:20.050000+0000", "flow_id": 985354549, "event_type": "alert", "src_ip": "192.0.2.10", "src_port": 31000, "dest_ip": "172.18.0.4", "dest_port": 1883, "proto": "TCP", "ip_v": 4, "pkt_src": "stream (flow timeout)", "community_id": "1:0NyLAO9tJkvJMcBaPPk6VOyNYVY=", "tx_id": 1, "alert": {"action": "allowed", "gid": 1, "signature_id": 2000002, "rev": 1, "signature": "IOT plaintext MQTT command namespace observed - verify authorization", "category": "Potential Policy Violation", "severity": 2}, "app_proto": "mqtt", "direction": "to_server"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	alert.action: 'allowed'
+	alert.category: 'Potential Policy Violation'
+	alert.gid: '1'
+	alert.rev: '1'
+	alert.severity: '2'
+	alert.signature: 'IOT plaintext MQTT command namespace observed - verify authorization'
+	alert.signature_id: '2000002'
+	app_proto: 'mqtt'
+	community_id: '1:0NyLAO9tJkvJMcBaPPk6VOyNYVY='
+	dest_ip: '172.18.0.4'
+	dest_port: '1883'
+	direction: 'to_server'
+	event_type: 'alert'
+	flow_id: '985354549'
+	ip_v: '4'
+	pkt_src: 'stream (flow timeout)'
+	proto: 'TCP'
+	src_ip: '192.0.2.10'
+	src_port: '31000'
+	timestamp: '2023-11-14T22:13:20.050000+0000'
+	tx_id: '1'
+
+**Phase 3: Completed filtering (rules).
+	id: '110171'
+	level: '6'
+	description: 'Suricata plaintext MQTT command observed; broker acceptance unconfirmed'
+	groups: '['hybrid_iot', 'suricata', 'policy_observation']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.

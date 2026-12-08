@@ -1,0 +1,4 @@
+{
+  "volume_prefix": "hybrid-iot-full-20261111",
+  "mqtt_lan_ip": "192.168.42.1"
+}

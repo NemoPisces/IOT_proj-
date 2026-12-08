@@ -1,0 +1,6 @@
+# Host-authenticated USB integrity observations; never a device MQTT self-claim.
+services:
+  collector:
+    volumes:
+      - ../.local-deploy/integrity-queue:/host-integrity:ro
+      - ../.local-deploy/integrity-hmac.key:/run/secrets/integrity_hmac:ro

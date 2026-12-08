@@ -1,0 +1,7 @@
+hosts:
+- 1513629884013:
+    password: J0PPGMfEQ5Nntc7-E7YnjKECP554g6ChaA1!
+    port: 55000
+    run_as: true
+    url: https://wazuh.manager
+    username: wazuh-wui

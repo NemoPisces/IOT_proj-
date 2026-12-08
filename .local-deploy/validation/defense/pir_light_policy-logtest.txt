@@ -1,0 +1,32 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"schema_version": 1, "source": "soar", "identity_basis": "mqtt_acl_request_topic", "device_id": "esp32-s3-01", "event_id": "offline-contract-only", "correlation_id": "offline-contract", "collected_at": "2026-11-12T09:51:44.287826+00:00", "event_type": "light_policy_violation", "payload": {"device_id": "esp32-s3-01", "policy_id": "offline-policy"}}
+'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	collected_at: '2026-11-12T09:51:44.287826+00:00'
+	correlation_id: 'offline-contract'
+	device_id: 'esp32-s3-01'
+	event_id: 'offline-contract-only'
+	event_type: 'light_policy_violation'
+	identity_basis: 'mqtt_acl_request_topic'
+	payload.device_id: 'esp32-s3-01'
+	payload.policy_id: 'offline-policy'
+	schema_version: '1'
+	source: 'soar'
+
+**Phase 3: Completed filtering (rules).
+	id: '110200'
+	level: '9'
+	description: '[SC03][DETECT] PIR lighting policy violated: MANUAL + motion + output OFF; physical feedback unverified'
+	groups: '['hybrid_iot', 'iot_security_detection', 'iot_sc03', 'light_protection', 'policy_violation']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+Unit test OK

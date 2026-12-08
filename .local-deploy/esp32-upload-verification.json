@@ -1,0 +1,22 @@
+{
+  "port": "COM7",
+  "files": {
+    "arm_now.py": "ee3c6fd7c9fbbb4e480abdfe5a8b542d7c8b7e7e0c734aa4e7114e1c68fd933c",
+    "ca.der": "939b8e8bd0ac412c125b996c61881e8f47f185857c421525df350fb3b2e0bceb",
+    "command_policy.py": "ebf56f24111e7ea9642c4d0977b66df519224500b2775c56cf37cca86b66c16b",
+    "config.py": "edd4dfe73e1430fc8162637c12e6b2403be7b6cd1f9f52040a9285c4a55a5acd",
+    "lab_physical01.py": "0bee861362a40e0dbd5a7851b891af5c1d3082c71575d2206540be85c9fb67d9",
+    "main.py": "b08837c1ed527b9082ebba7f461e1e4ef0b309af3e747aa62df3e95d14e626fa",
+    "mqtt_bridge.py": "9ddb2a415ec5e8b4cf80fb867f673a4a79e4763f022db82ecb17bc8aa32fe48c",
+    "physical01_bridge.py": "7238feec68942057e98c43a0b55efb311a29d130db2e0cd2b153c5b18f5c17c9",
+    "physical01_policy.py": "5d2b1e73ac336c873dcdb1d84e55cfc24f8b231c336481516352767a1ff5af60",
+    "web_ui.py": "fb6c6f967d0419459d5d0c7f84673827b610d1df52d57b2ca0f925d4f96fb928",
+    "mqtt_as/LICENSE": "421a1d9625aead51787a164db4c4ab4d6b982f5c6a047025aa34903ed654c010",
+    "mqtt_as/PROVENANCE.md": "c7832c9d12570fda164bed6030462e35e2f9225618547833260a4bfc77f9bdf5",
+    "mqtt_as/__init__.py": "003caf633d1d34f5dc01c960ab33306e2f5ce0f160cdd845d793ccda15d28993"
+  },
+  "verified": true,
+  "wifi": "HOAI TAM",
+  "broker_ip": "192.168.1.21",
+  "armed": false
+}

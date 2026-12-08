@@ -1,0 +1,141 @@
+{
+  "created_utc": "2026-11-11T17:39:15.396036+00:00",
+  "scope": "defender implementation; Kali attacks deferred",
+  "backend_tests": {
+    "tests": "154",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  "separate_soar_mosquitto_sandbox": "PASS: actual restrict/restore; isolated broker, no main ACL change",
+  "offline_wazuh_contracts": [
+    {
+      "case": "gateway_replay_rejected",
+      "expected_rule": "110190",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "gateway_request_rejected",
+      "expected_rule": "110191",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "command_forward_enqueued",
+      "expected_rule": "110192",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "gateway_connected",
+      "expected_rule": "110193",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "gateway_forward_failed",
+      "expected_rule": "110194",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "fixture_suppressed",
+      "expected_rule": "110195",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "spoofed_producer_not_replay",
+      "expected_rule": "110100",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    },
+    {
+      "case": "broker_acl_denial",
+      "expected_rule": "110101",
+      "passed": true,
+      "mode": "offline_logtest_not_live_ingestion"
+    }
+  ],
+  "actual_agent": {
+    "incident": "324ece632dda491ea819eb5ed15694c5",
+    "source": "existing actual Wazuh Suricata alert, not a Kali test",
+    "model": "qwen3:4b",
+    "backend": "ollama_agent",
+    "report": "evidence\\local\\ai\\reports\\324ece632dda491ea819eb5ed15694c5-20261111T173206684044Z.json",
+    "analysis_seconds": 140.461,
+    "live_queries": 1,
+    "tools": [
+      "get_incident",
+      "get_live_history",
+      "get_response_options"
+    ],
+    "fallback": null
+  },
+  "actual_soar": {
+    "indexed_audit_records": [
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "_6ary6EBoinSTfV9HTGk",
+        "timestamp": "2026-11-11T17:32:28.250+0000",
+        "event_type": "network_collection_completed"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "-6aqy6EBoinSTfV9xzGz",
+        "timestamp": "2026-11-11T17:32:08.149+0000",
+        "event_type": "network_collection_completed"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "-aaqy6EBoinSTfV9xzGz",
+        "timestamp": "2026-11-11T17:32:08.148+0000",
+        "event_type": "agent_readonly_response_accepted"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "uqamy6EBoinSTfV9YjGC",
+        "timestamp": "2026-11-11T17:27:11.955+0000",
+        "event_type": "network_collection_completed"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "uKamy6EBoinSTfV9YjGC",
+        "timestamp": "2026-11-11T17:27:11.954+0000",
+        "event_type": "agent_readonly_response_accepted"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "Uaahy6EBoinSTfV9PTHn",
+        "timestamp": "2026-11-11T17:21:41.690+0000",
+        "event_type": "network_collection_completed"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "T6ahy6EBoinSTfV9PTHn",
+        "timestamp": "2026-11-11T17:21:39.688+0000",
+        "event_type": "agent_readonly_response_accepted"
+      },
+      {
+        "index": "wazuh-alerts-4.x-2026.11.11",
+        "document_id": "H6aOy6EBoinSTfV9kC_A",
+        "timestamp": "2026-11-11T17:01:17.758+0000",
+        "event_type": "network_collection_completed"
+      }
+    ],
+    "latest_artifacts": [
+      "2026-11-11T17:32:28.113505+00:00",
+      "2026-11-11T17:32:07.624914+00:00",
+      "2026-11-11T17:27:11.129437+00:00"
+    ],
+    "response": "read-only network evidence + service health; no NAT IP block"
+  },
+  "dashboard_revision_matches_source": true,
+  "ui_edit_scope": "User confirmed separate Smart Home UI changes; preserved and not uploaded by defender work",
+  "kali_cases": {
+    "mqtt_acl_denial": "NOT_RUN",
+    "application_replay": "NOT_RUN",
+    "bounded_connection_burst": "NOT_RUN"
+  }
+}

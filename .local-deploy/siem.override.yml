@@ -1,0 +1,33 @@
+volumes:
+  broker_logs:
+    name: hybrid-iot-full-20261111_broker_logs
+  collector_data:
+    name: hybrid-iot-full-20261111_collector_data
+  filebeat_etc:
+    name: hybrid-iot-full-20261111_filebeat_etc
+  filebeat_var:
+    name: hybrid-iot-full-20261111_filebeat_var
+  wazuh-dashboard-config:
+    name: hybrid-iot-full-20261111_wazuh-dashboard-config
+  wazuh-dashboard-custom:
+    name: hybrid-iot-full-20261111_wazuh-dashboard-custom
+  wazuh-indexer-data:
+    name: hybrid-iot-full-20261111_wazuh-indexer-data
+  wazuh_active_response:
+    name: hybrid-iot-full-20261111_wazuh_active_response
+  wazuh_agentless:
+    name: hybrid-iot-full-20261111_wazuh_agentless
+  wazuh_api_configuration:
+    name: hybrid-iot-full-20261111_wazuh_api_configuration
+  wazuh_etc:
+    name: hybrid-iot-full-20261111_wazuh_etc
+  wazuh_integrations:
+    name: hybrid-iot-full-20261111_wazuh_integrations
+  wazuh_logs:
+    name: hybrid-iot-full-20261111_wazuh_logs
+  wazuh_queue:
+    name: hybrid-iot-full-20261111_wazuh_queue
+  wazuh_var_multigroups:
+    name: hybrid-iot-full-20261111_wazuh_var_multigroups
+  wazuh_wodles:
+    name: hybrid-iot-full-20261111_wazuh_wodles

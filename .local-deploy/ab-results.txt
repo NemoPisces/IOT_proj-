@@ -1,0 +1,37 @@
+OLD 1 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db9672234a078cf7554acd226cd5", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 8.695, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\
+NEW 1 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db96", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 538, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4177, "llm_ms": 6147, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1518, "output_tokens": 213, "validation_ms": 22, "total_ms": 6724}, "field_errors": {"ket_luan": "unverifi
+OLD 1 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb12f34089b3240a239ceb4f38", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 13.762, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks
+NEW 1 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 524, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4281, "llm_ms": 7798, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1505, "output_tokens": 235, "validation_ms": 8, "total_ms": 8345}, "field_errors": {}, "report": "1a1753cb
+OLD 1 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e133ed4763ac326274681bb2a6", "model": "qwen3:4b", "backend": "deterministic_fallback", "duration_seconds": 22.317, "fallback": "local_model_output_or_tool_validation_failed", "fallback_detail": "sensor_command_confusion", "report": "F:\\iot
+NEW 1 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e1", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 516, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4398, "llm_ms": 6347, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1586, "output_tokens": 227, "validation_ms": 9, "total_ms": 6888}, "field_errors": {"nguyen_nhan": "rule_i
+OLD 2 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db9672234a078cf7554acd226cd5", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 8.047, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\
+NEW 2 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db96", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 690, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4177, "llm_ms": 8103, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1518, "output_tokens": 213, "validation_ms": 15, "total_ms": 8838}, "field_errors": {"ket_luan": "unverifi
+OLD 2 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb12f34089b3240a239ceb4f38", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 15.109, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks
+NEW 2 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 717, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4281, "llm_ms": 8048, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1505, "output_tokens": 253, "validation_ms": 24, "total_ms": 8815}, "field_errors": {}, "report": "1a1753c
+OLD 2 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e133ed4763ac326274681bb2a6", "model": "qwen3:4b", "backend": "deterministic_fallback", "duration_seconds": 27.559, "fallback": "local_model_output_or_tool_validation_failed", "fallback_detail": "sensor_command_confusion", "report": "F:\\iot
+NEW 2 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e1", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 2, "live_queries_ms": 742, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4398, "llm_ms": 6498, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1586, "output_tokens": 227, "validation_ms": 13, "total_ms": 7272}, "field_errors": {"nguyen_nhan": "rule_
+OLD 3 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db9672234a078cf7554acd226cd5", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 7.552, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\
+NEW 3 fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db96", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 540, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4177, "llm_ms": 6124, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1518, "output_tokens": 213, "validation_ms": 9, "total_ms": 6687}, "field_errors": {"ket_luan": "unverifie
+OLD 3 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb12f34089b3240a239ceb4f38", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 12.968, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks
+NEW 3 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 552, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4281, "llm_ms": 6876, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1505, "output_tokens": 253, "validation_ms": 14, "total_ms": 7460}, "field_errors": {}, "report": "1a1753c
+OLD 3 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e133ed4763ac326274681bb2a6", "model": "qwen3:4b", "backend": "deterministic_fallback", "duration_seconds": 25.706, "fallback": "local_model_output_or_tool_validation_failed", "fallback_detail": "sensor_command_confusion", "report": "F:\\iot
+NEW 3 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e1", "run": "cold", "backend": "ollama_agent", "fallback": null, "detail": null, "latency": {"context_ms": 1, "live_queries_ms": 814, "facts_ms": 0, "report_detail": "compact", "prompt_chars": 4398, "llm_ms": 7877, "provider": "ollama", "model": "qwen3:4b", "cache_hit": false, "input_tokens": 1586, "output_tokens": 227, "validation_ms": 14, "total_ms": 8735}, "field_errors": {"nguyen_nhan": "rule_
+DONE

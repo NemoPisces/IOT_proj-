@@ -1,0 +1,48 @@
+{
+  "observed_at": "2026-10-30T06:48:21.624140+00:00",
+  "boot_id": "1a0ddf5589d035f12c52ce25",
+  "results": [
+    {
+      "case": "valid_off",
+      "passed": true,
+      "expected": "command_executed",
+      "command_id": "3cea6cda63c1490da6bc2c70c58ab094",
+      "observed_types": [
+        "state",
+        "fan_control",
+        "command_executed"
+      ],
+      "correlation_basis": "exact_command_id"
+    },
+    {
+      "case": "duplicate_off",
+      "passed": true,
+      "expected": "command_duplicate",
+      "command_id": "3cea6cda63c1490da6bc2c70c58ab094",
+      "observed_types": [
+        "command_duplicate"
+      ],
+      "correlation_basis": "exact_command_id"
+    },
+    {
+      "case": "invalid_value",
+      "passed": true,
+      "expected": "command_rejected",
+      "command_id": "ee197a8426b04bde87a7f4837079c4d7",
+      "observed_types": [
+        "command_rejected"
+      ],
+      "correlation_basis": "isolated_sequential_window_same_boot_no_command_id_in_rejection"
+    },
+    {
+      "case": "expired_off",
+      "passed": true,
+      "expected": "command_rejected",
+      "command_id": "f2e936d2b7cc4869a84f98198dd4bae9",
+      "observed_types": [
+        "command_rejected"
+      ],
+      "correlation_basis": "isolated_sequential_window_same_boot_no_command_id_in_rejection"
+    }
+  ]
+}

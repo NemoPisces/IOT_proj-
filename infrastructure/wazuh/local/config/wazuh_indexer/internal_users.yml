@@ -1,0 +1,13 @@
+_meta:
+  config_version: 2
+  type: internalusers
+admin:
+  backend_roles:
+  - admin
+  description: Demo admin user
+  hash: $2b$12$.ZN5bKDqlznkxdJ4S12svujwxKzbZferKoNbT3gzu/SLP6pr7btOa
+  reserved: true
+kibanaserver:
+  description: Demo kibanaserver user
+  hash: $2b$12$GDWp35HI.RQrK3mQfAY/Be6ULD/0iwyfuTZlDEmFtDVzIbm5cqC36
+  reserved: true

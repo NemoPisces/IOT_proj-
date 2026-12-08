@@ -1,0 +1,343 @@
+<group name="hybrid_iot,">
+  <rule id="110100" level="0">
+    <decoded_as>json</decoded_as>
+    <field name="schema_version">^1$</field>
+    <description>Hybrid IoT structured event</description>
+  </rule>
+  <rule id="110101" level="7">
+    <if_sid>110100</if_sid>
+    <field name="source">^mosquitto$</field>
+    <field name="event_type">^mqtt_publish_denied$</field>
+    <description>[SC01][BLOCKED] Broker ACL denied protected MQTT publish; actor=$(payload.actor_id)</description>
+    <group>iot_security_detection,iot_sc01,iot_blocked_request,access_denied,</group>
+  </rule>
+  <rule id="110102" level="6">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^mqtt_authentication_rejected$</field>
+    <description>[AUTH][DENIED] MQTT login rejected; identity may be unknown</description>
+    <group>iot_authentication,access_denied,</group>
+  </rule>
+  <rule id="110103" level="5">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^device_timeout$</field>
+    <description>[DEVICE][AVAILABILITY] Heartbeat timeout; attack not established</description>
+    <group>iot_availability,availability,</group>
+  </rule>
+  <rule id="110104" level="6">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^telemetry_integrity_anomaly$</field>
+    <description>[DEVICE][ANOMALY] Telemetry violates configured bounds; cause unconfirmed</description>
+    <group>iot_measurement_anomaly,integrity_anomaly,</group>
+  </rule>
+  <rule id="110105" level="3">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^device_recovered$</field>
+    <description>IoT device reporting recovered</description>
+  </rule>
+  <rule id="110106" level="3">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^command_executed$</field>
+    <description>[DEVICE][EXECUTED] Device reports command execution; correlate command_id</description>
+    <group>iot_command_telemetry,</group>
+  </rule>
+  <rule id="110108" level="3">
+    <if_sid>110100</if_sid>
+    <field name="payload.status">^OFFLINE$</field>
+    <description>[DEVICE][OFFLINE] Device reports disconnected; not proof of attack</description>
+    <group>iot_availability,availability,</group>
+  </rule>
+  <rule id="110110" level="3">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^1000001$</field>
+    <description>Suricata benign visibility marker; pipeline verification only</description>
+    <group>suricata,lab_validation,</group>
+  </rule>
+  <rule id="110120" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^soar$</field>
+    <description>[SOAR][AUDIT] $(event_type); audit record is not an attack count</description>
+    <group>iot_soar_audit,soar_audit,</group>
+  </rule>
+  <rule id="110121" level="9">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^action_failed$</field>
+    <description>SOAR defensive action failed; reconciliation required</description>
+    <group>soar_failure,</group>
+  </rule>
+  <rule id="110130" level="3">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gesture_lab$</field>
+    <field name="event_type">^gesture_mapping_request_accepted$</field>
+    <description>SC-PHYSICAL-01 authorized lab request accepted on a protected topic; actor from broker ACL</description>
+    <group>physical01,lab_request,</group>
+  </rule>
+  <rule id="110131" level="8">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^light_suppression_changed$</field>
+    <description>SC-PHYSICAL-01 light output suppression engaged; PIR still sensed</description>
+    <group>physical01,integrity_anomaly,</group>
+  </rule>
+  <rule id="110132" level="8">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^gesture_mapping_changed$</field>
+    <description>SC-PHYSICAL-01 gesture mapping deviated from baseline</description>
+    <group>physical01,integrity_anomaly,</group>
+  </rule>
+  <rule id="110133" level="5">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^gesture_mapping_request_rejected$</field>
+    <description>SC-PHYSICAL-01 lab request rejected by device policy</description>
+    <group>physical01,access_denied,</group>
+  </rule>
+  <rule id="110134" level="9">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^gesture_mapping_recovery_failed$</field>
+    <description>SC-PHYSICAL-01 GPIO recovery failed; operator observation required</description>
+    <group>physical01,soar_failure,</group>
+  </rule>
+  <rule id="110135" level="3">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^gesture_mapping_restored$</field>
+    <description>SC-PHYSICAL-01 mapping restored to baseline</description>
+    <group>physical01,</group>
+  </rule>
+  <rule id="110140" level="9">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gateway_lab$</field>
+    <field name="event_type">^gateway_privilege_escalation_forwarded$</field>
+    <description>SC-PHYSICAL-01 lab gateway forwarded a privileged light request beyond the caller's rights (confused deputy); actor from broker ACL topic</description>
+    <group>physical01,privilege_escalation,</group>
+  </rule>
+  <rule id="110141" level="5">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gateway_lab$</field>
+    <field name="event_type">^gateway_request_denied$</field>
+    <description>SC-PHYSICAL-01 lab gateway denied an unauthorized action in safe mode; not an escalation</description>
+    <group>physical01,access_denied,</group>
+  </rule>
+  <rule id="110142" level="3">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gateway_lab$</field>
+    <field name="event_type">^gateway_request_forwarded$</field>
+    <description>SC-PHYSICAL-01 lab gateway forwarded an authorized request</description>
+    <group>physical01,</group>
+  </rule>
+  <rule id="110143" level="8">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gesture_lab$</field>
+    <field name="event_type">^light_command_executed$</field>
+    <description>SC-PHYSICAL-01 device executed a relayed light command on GPIO5; operator observation required</description>
+    <group>physical01,integrity_anomaly,</group>
+  </rule>
+  <rule id="110144" level="9">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^light_command_failed$</field>
+    <description>SC-PHYSICAL-01 device light command failed; operator observation required</description>
+    <group>physical01,soar_failure,</group>
+  </rule>
+  <rule id="110145" level="8">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gesture_lab$</field>
+    <field name="event_type">^light_mode_changed$</field>
+    <description>SC-PHYSICAL-01 device accepted a relayed light-mode flip (motion now drives GPIO5); operator observation required</description>
+    <group>physical01,integrity_anomaly,</group>
+  </rule>
+  <rule id="110146" level="9">
+    <if_sid>110100</if_sid>
+    <field name="event_type">^light_mode_change_failed$</field>
+    <description>SC-PHYSICAL-01 device light-mode change failed; operator observation required</description>
+    <group>physical01,soar_failure,</group>
+  </rule>
+  <rule id="110150" level="9">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gateway_lab$</field>
+    <field name="event_type">^replay_attempt_detected$</field>
+    <field name="result">^success$</field>
+    <description>SC-REPLAY-01 lab gateway re-minted the caller nonce and relayed a REPLAYED request; device execution requires separate correlated evidence</description>
+    <group>replay01,replay_attack,</group>
+  </rule>
+  <rule id="110151" level="5">
+    <if_sid>110100</if_sid>
+    <field name="device_source">^gateway_lab$</field>
+    <field name="event_type">^replay_attempt_detected$</field>
+    <field name="result">^rejected$</field>
+    <description>SC-REPLAY-01 lab gateway saw a replayed caller request; caller nonce preserved so the device will reject the duplicate (replay blocked)</description>
+    <group>replay01,</group>
+  </rule>
+  <rule id="110152" level="0">
+    <if_sid>110150</if_sid>
+    <field name="test_fixture">^true$</field>
+    <description>SC-REPLAY-01 test-fixture replay (accepted) suppressed; not a live alert</description>
+    <group>replay01,lab_validation,</group>
+  </rule>
+  <rule id="110153" level="0">
+    <if_sid>110151</if_sid>
+    <field name="test_fixture">^true$</field>
+    <description>SC-REPLAY-01 test-fixture replay (rejected) suppressed; not a live alert</description>
+    <group>replay01,lab_validation,</group>
+  </rule>
+  <rule id="110160" level="10">
+    <if_sid>110100</if_sid>
+    <field name="source">^host_integrity$</field>
+    <field name="identity_basis">^verified_host_hmac$</field>
+    <field name="event_type">^device_code_integrity_mismatch$</field>
+    <description>SC-TAMPER-01 trusted host USB readback differs from approved application manifest</description>
+  </rule>
+  <rule id="110161" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^host_integrity$</field>
+    <field name="identity_basis">^verified_host_hmac$</field>
+    <field name="event_type">^device_code_integrity_restored$</field>
+    <description>SC-TAMPER-01 application recovery verified by host readback</description>
+  </rule>
+  <rule id="110162" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^host_integrity$</field>
+    <field name="event_type">^device_code_integrity_match$</field>
+    <description>SC-TAMPER-01 approved application baseline matches host readback</description>
+  </rule>
+  <rule id="110170" level="7">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^2000001$</field>
+    <description>[IDS][DETECT] MQTT SYN burst threshold reached; service disruption unproven</description>
+    <group>iot_network_detection,suricata,network_anomaly,</group>
+  </rule>
+  <rule id="110171" level="6">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^2000002$</field>
+    <description>[IDS][CONTEXT] Plaintext MQTT observed on broker network; acceptance/abuse unconfirmed</description>
+    <group>iot_network_context,suricata,policy_observation,</group>
+  </rule>
+  <rule id="110172" level="7">
+    <if_sid>110100</if_sid>
+    <field name="source">^mosquitto$</field>
+    <field name="event_type">^mqtt_connection_burst$</field>
+    <description>[NETWORK][DETECT] MQTT connection burst threshold reached; service disruption unproven</description>
+    <group>iot_network_detection,network_anomaly,availability,</group>
+  </rule>
+  <rule id="110181" level="10">
+    <if_sid>86600</if_sid>
+    <field name="source">^sc07_monitor$</field>
+    <field name="event_type">^sc07_resource_pressure$</field>
+    <field name="target">^sc07-broker$</field>
+    <description>[SC07][DETECT] Isolated MQTT broker RAM exceeded 80% of its limit</description>
+    <group>iot_sc07,availability,resource_pressure,</group>
+  </rule>
+  <rule id="110182" level="3">
+    <if_sid>86600</if_sid>
+    <field name="source">^sc07_monitor$</field>
+    <field name="event_type">^sc07_monitor_finished$</field>
+    <description>[SC07][MONITOR] Bounded MQTT resource-pressure test monitor finished</description>
+    <group>iot_sc07,lab_telemetry,</group>
+  </rule>
+  <rule id="110180" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^device$</field>
+    <field name="device_id">^esp32-s3-01$</field>
+    <field name="event_type" type="pcre2">^(health|state|light_control|fan_control|motion_detected|motion_cleared)$</field>
+    <description>[DEVICE][TELEMETRY] $(event_type); operational evidence, not an attack finding</description>
+    <group>iot_device_telemetry,iot_telemetry,</group>
+  </rule>
+  <rule id="110109" level="3">
+    <if_sid>110101</if_sid>
+    <field name="historical_broker_event">^true$</field>
+    <description>Historical broker denial read during log recovery; not a new attack</description>
+    <group>broker_backfill,</group>
+  </rule>
+  <rule id="110190" level="7">
+    <if_sid>110100</if_sid>
+    <field name="source">^command_gateway$</field>
+    <field name="identity_basis">^mqtt_acl_request_topic$</field>
+    <field name="event_type">^gateway_replay_rejected$</field>
+    <field name="payload.reason">^duplicate$</field>
+    <description>[SC02][BLOCKED] Gateway rejected duplicate command_id; verify single execution</description>
+    <group>iot_security_detection,iot_sc02,iot_blocked_request,replay_blocked,access_denied,</group>
+  </rule>
+  <rule id="110191" level="5">
+    <if_sid>110100</if_sid>
+    <field name="source">^command_gateway$</field>
+    <field name="event_type">^gateway_request_rejected$</field>
+    <description>[GATEWAY][DENIED] Request rejected: $(payload.reason); intent unconfirmed</description>
+    <group>iot_gateway_policy,gateway_policy,</group>
+  </rule>
+  <rule id="110107" level="8" ignore="60">
+    <if_sid>110191</if_sid>
+    <field name="identity_basis">^mqtt_acl_request_topic$</field>
+    <field name="device_id">^plug-01$</field>
+    <field name="payload.reason">^rate_limited$</field>
+    <description>[SC03][RATE LIMITED] Command Gateway blocked an excess control request for plug-01; actor intent requires separate evidence</description>
+    <group>iot_security_detection,command_abuse,iot_sc03,rate_limited,</group>
+  </rule>
+  <rule id="110192" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^command_gateway$</field>
+    <field name="event_type">^command_forward_enqueued$</field>
+    <description>[GATEWAY][QUEUED] Command enqueued; device execution requires separate evidence</description>
+    <group>iot_command_telemetry,gateway_telemetry,</group>
+  </rule>
+  <rule id="110193" level="3">
+    <if_sid>110100</if_sid>
+    <field name="source">^command_gateway$</field>
+    <field name="event_type">^gateway_connected$</field>
+    <description>[GATEWAY][ONLINE] Command gateway connected; operational pipeline evidence</description>
+    <group>iot_service_health,gateway_telemetry,</group>
+  </rule>
+  <rule id="110194" level="5">
+    <if_sid>110100</if_sid>
+    <field name="source">^command_gateway$</field>
+    <field name="event_type">^gateway_forward_failed$</field>
+    <description>[GATEWAY][ERROR] Command enqueue failed; not a successful forward</description>
+    <group>iot_response_failure,gateway_failure,</group>
+  </rule>
+  <rule id="110195" level="0">
+    <if_sid>110190</if_sid>
+    <field name="test_fixture">^true$</field>
+    <description>Offline replay fixture suppressed; not a live finding</description>
+    <group>lab_validation,</group>
+  </rule>
+  <rule id="110200" level="9">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^light_policy_violation$</field>
+    <field name="payload.device_id">^esp32-s3-01$</field>
+    <description>[SC03][DETECT] PIR lighting policy violated: MANUAL + motion + output OFF; physical feedback unverified</description>
+    <group>iot_security_detection,iot_sc03,light_protection,policy_violation,</group>
+  </rule>
+  <rule id="110201" level="3">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^light_auto_restored_verified$</field>
+    <description>[SOAR][VERIFIED] AUTO mode restored in SIEM; physical lamp feedback still required</description>
+    <group>iot_recovery,iot_software_verification,</group>
+  </rule>
+  <rule id="110202" level="3">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^light_physical_recovery_operator_confirmed$</field>
+    <description>[SOAR][HUMAN CHECK] Operator confirmed physical lamp recovery; not an independent sensor measurement</description>
+    <group>iot_recovery,iot_human_verification,</group>
+  </rule>
+  <rule id="110203" level="3">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^light_hold_retest_verified$</field>
+    <description>[SOAR][RETEST] Exact post-response command IDs rejected by gateway; evidence scope is limited</description>
+    <group>iot_response_verification,</group>
+  </rule>
+  <rule id="110204" level="8">
+    <if_sid>110120</if_sid>
+    <field name="event_type" type="pcre2">^(light_recovery_failed|evidence_collection_failed|network_collection_failed)$</field>
+    <description>[SOAR][ERROR] $(event_type); investigate before retrying</description>
+    <group>iot_response_failure,soar_failure,</group>
+  </rule>
+  <rule id="110205" level="3">
+    <if_sid>110120</if_sid>
+    <field name="event_type">^light_recovery_approved$</field>
+    <description>[SOAR][DECISION] Light recovery approved; basis=$(payload.approval_basis)</description>
+    <group>iot_response_decision,</group>
+  </rule>
+  <rule id="110210" level="9" ignore="120">
+    <if_sid>110100</if_sid>
+    <field name="device_id">^door-01$</field>
+    <field name="event_type">^state$</field>
+    <field name="payload.locked">^false$</field>
+    <description>[VIRTUAL][DOOR] Smart-door reported UNLOCKED (locked=false); unauthorized actuation suspected</description>
+    <group>iot_security_detection,door_unlock,physical_effect,</group>
+  </rule>
+</group>

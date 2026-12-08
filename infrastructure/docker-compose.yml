@@ -1,0 +1,44 @@
+name: hybrid-iot-security
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2.0.22@sha256:09b62ff32c2e7b64d4b431b9a89236073289b68db273de2b089edeb9b0d92b5c
+    user: "1883:1883"
+    entrypoint: ["/bin/sh", "/opt/broker.sh"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MQTT_HOST_PORT:-1884}:1883"
+    networks: [iot_net]
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./mosquitto/acl:/mosquitto/config/acl:ro
+      - ./mosquitto/broker.sh:/opt/broker.sh:ro
+      - ./secrets/password_file:/run/secrets/password_file:ro
+      - ./secrets/health:/run/secrets/health:ro
+      - broker_data:/mosquitto/data
+      - broker_logs:/mosquitto/log
+    environment:
+      TZ: UTC
+      XDG_CONFIG_HOME: /run/secrets/health
+    healthcheck:
+      test: ["CMD", "mosquitto_pub", "-i", "healthcheck", "-h", "127.0.0.1", "-p", "1883", "-t", "lab/healthcheck", "-m", "ready", "-q", "1"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: [/tmp]
+    mem_limit: 128m
+    cpus: 0.5
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "3"
+networks:
+  iot_net:
+    driver: bridge
+volumes:
+  broker_data:
+  broker_logs:

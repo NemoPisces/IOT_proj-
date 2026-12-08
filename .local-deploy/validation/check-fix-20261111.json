@@ -1,0 +1,99 @@
+{
+  "checked_at_vn": "2026-11-11T22:21:18.427964+07:00",
+  "offline_tests_passed": 245,
+  "hardware_attack_run": false,
+  "firmware_uploaded": false,
+  "deleted_project_data": false,
+  "board_http": {
+    "status": 200,
+    "body": {
+      "state_basis": "gpio_output_not_physical_feedback",
+      "pir_warmup": false,
+      "gesture": "NONE",
+      "fans": [
+        false,
+        false
+      ],
+      "motion": false,
+      "light": false,
+      "selected": 1,
+      "light_mode": "auto",
+      "sensor": false
+    }
+  },
+  "preview_http": {
+    "status": 200,
+    "body": {
+      "state_basis": "gpio_output_not_physical_feedback",
+      "pir_warmup": false,
+      "gesture": "NONE",
+      "fans": [
+        false,
+        false
+      ],
+      "motion": false,
+      "light": false,
+      "selected": 1,
+      "light_mode": "auto",
+      "sensor": false
+    }
+  },
+  "defender": {
+    "status": 200,
+    "body": {
+      "device": {
+        "state_basis": "gpio_output_not_physical_feedback",
+        "pir_warmup": false,
+        "gesture": "NONE",
+        "fans": [
+          false,
+          false
+        ],
+        "motion": false,
+        "light": false,
+        "selected": 1,
+        "light_mode": "auto",
+        "sensor": false,
+        "state_observed_at": "2026-11-11T11:48:59.758292Z",
+        "observed_age_seconds": 12740.1,
+        "state_is_current": false
+      },
+      "monitor": {
+        "running": true,
+        "last_sync": "2026-11-11T15:21:10.747054+00:00",
+        "error": null,
+        "pending_analysis": 0,
+        "automatic_containment": false
+      }
+    }
+  },
+  "wazuh_http": 200,
+  "agent": {
+    "backend": "ollama_agent",
+    "fallback_reason": null,
+    "evidence_source": "wazuh_indexer",
+    "analysis_created_utc": "2026-11-11T15:11:32.220544+00:00",
+    "report": "D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\evidence\\local\\ai\\reports\\4d73167d34564b53aee119b2967dc9a1-20261111T151132220735Z.json"
+  },
+  "device_control_source_unchanged": {
+    "main.py": true,
+    "mqtt_bridge.py": true,
+    "command_policy.py": true
+  },
+  "usb": {
+    "port": "COM7",
+    "status": "cannot_configure",
+    "windows_error": 433,
+    "verified_by": "direct_pyserial_open_without_commands"
+  },
+  "docker_containers": [
+    "hybrid-iot-security-collector-1 Up 4 minutes (healthy)",
+    "hybrid-iot-sensor-suricata-1 Up 12 minutes",
+    "hybrid-iot-security-mosquitto-1 Up 15 minutes (healthy)",
+    "hybrid-iot-ai-ollama-1 Up 15 minutes",
+    "hybrid-iot-siem-wazuh.dashboard-1 Up 10 minutes",
+    "hybrid-iot-siem-wazuh.manager-1 Up 15 minutes",
+    "hybrid-iot-siem-wazuh.indexer-1 Up 15 minutes",
+    "hybrid-iot-security-command-gateway-1 Up 15 minutes"
+  ]
+}

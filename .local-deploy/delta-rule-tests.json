@@ -1,0 +1,26 @@
+[
+  {
+    "result": "success",
+    "test_fixture": false,
+    "expected": "110150",
+    "actual": "110150"
+  },
+  {
+    "result": "rejected",
+    "test_fixture": false,
+    "expected": "110151",
+    "actual": "110151"
+  },
+  {
+    "result": "success",
+    "test_fixture": true,
+    "expected": "110152",
+    "actual": "110152"
+  },
+  {
+    "result": "rejected",
+    "test_fixture": true,
+    "expected": "110153",
+    "actual": "110153"
+  }
+]

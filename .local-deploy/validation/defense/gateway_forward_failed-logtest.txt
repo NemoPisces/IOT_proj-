@@ -1,0 +1,32 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"schema_version": 1, "source": "command_gateway", "identity_basis": "mqtt_acl_request_topic", "device_id": "esp32-s3-01", "event_id": "offline-contract-only", "correlation_id": "offline-contract", "collected_at": "2026-11-12T09:51:44.287826+00:00", "event_type": "gateway_forward_failed", "payload": {"actor_id": "node-red", "reason": "mqtt_enqueue_failed"}}
+'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	collected_at: '2026-11-12T09:51:44.287826+00:00'
+	correlation_id: 'offline-contract'
+	device_id: 'esp32-s3-01'
+	event_id: 'offline-contract-only'
+	event_type: 'gateway_forward_failed'
+	identity_basis: 'mqtt_acl_request_topic'
+	payload.actor_id: 'node-red'
+	payload.reason: 'mqtt_enqueue_failed'
+	schema_version: '1'
+	source: 'command_gateway'
+
+**Phase 3: Completed filtering (rules).
+	id: '110194'
+	level: '5'
+	description: '[GATEWAY][ERROR] Command enqueue failed; not a successful forward'
+	groups: '['hybrid_iot', 'iot_response_failure', 'gateway_failure']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+Unit test OK

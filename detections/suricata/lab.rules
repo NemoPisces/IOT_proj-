@@ -1,0 +1,6 @@
+# Explicit benign marker. This verifies IDS visibility, not attack detection.
+alert mqtt any any -> any 1883 (msg:"LAB ONLY Phase 5 visibility marker"; flow:established,to_server; mqtt.publish.topic; content:"lab/test/lab-denied-test/events"; startswith; endswith; mqtt.publish.message; content:"PHASE5_VISIBILITY_MARKER"; startswith; endswith; sid:1000001; rev:1;)
+
+# Observable network conditions; neither rule proves physical impact or malicious intent.
+alert tcp any any -> $HOME_NET [1883,8883] (msg:"IOT MQTT connection SYN burst - investigate availability"; flags:S; flow:stateless; threshold:type both, track by_src, count 20, seconds 5; classtype:attempted-dos; sid:2000001; rev:1;)
+alert mqtt any any -> $HOME_NET 1883 (msg:"IOT plaintext MQTT command namespace observed - verify authorization"; flow:established,to_server; mqtt.publish.topic; content:"lab/devices/"; startswith; content:"/commands"; endswith; classtype:policy-violation; sid:2000002; rev:1;)

@@ -1,0 +1,8 @@
+services:
+  command-gateway:
+    environment:
+      GATEWAY_AUDIT_FILE: /audit/events.ndjson
+    volumes:
+      - type: bind
+        source: ${GATEWAY_AUDIT_DIR:?Run scripts/prepare_defense.py and set GATEWAY_AUDIT_DIR}
+        target: /audit

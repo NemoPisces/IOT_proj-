@@ -1,0 +1,6 @@
+### fe20db9672234a078cf7554acd226cd5
+{"incident": "fe20db9672234a078cf7554acd226cd5", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 8.972, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\\fe20db9672234a078cf7554acd226cd5-qwen3_4b-20261113T035954959276Z.json", "tools": ["get_incident", "get_live_commands"], "inference_calls": 
+### 1a1753cb12f34089b3240a239ceb4f38
+{"incident": "1a1753cb12f34089b3240a239ceb4f38", "model": "qwen3:4b", "backend": "ollama_agent", "duration_seconds": 14.741, "fallback": null, "fallback_detail": null, "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\\1a1753cb12f34089b3240a239ceb4f38-qwen3_4b-20261113T040010486520Z.json", "tools": ["get_incident", "get_live_commands"], "inference_calls":
+### 4fc988e133ed4763ac326274681bb2a6
+{"incident": "4fc988e133ed4763ac326274681bb2a6", "model": "qwen3:4b", "backend": "deterministic_fallback", "duration_seconds": 36.986, "fallback": "local_model_output_or_tool_validation_failed", "fallback_detail": "sensor_command_confusion", "report": "F:\\iot_new\\BAN_GIAO_IOT_20261112_1920\\PROJECT\\evidence\\local\\ai\\benchmarks\\4fc988e133ed4763ac326274681bb2a6-qwen3_4b-20261113T040048149826Z

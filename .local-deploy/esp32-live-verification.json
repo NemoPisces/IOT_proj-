@@ -1,0 +1,75 @@
+{
+  "http": 200,
+  "status": {
+    "state_basis": "gpio_output_not_physical_feedback",
+    "pir_warmup": false,
+    "gesture": "NONE",
+    "fans": [
+      false,
+      false
+    ],
+    "motion": false,
+    "light": false,
+    "selected": 1,
+    "light_mode": "auto",
+    "sensor": true
+  },
+  "recent_board_events": [
+    {
+      "collected_at": "2026-11-10T18:50:38.143636Z",
+      "event_type": "state",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:37Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:50:38.298606Z",
+      "event_type": "state",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:37Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:50:43.849851Z",
+      "event_type": "heartbeat",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:42Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:50:44.025032Z",
+      "event_type": "health",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:43Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:50:54.019127Z",
+      "event_type": "heartbeat",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:52Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:50:54.147264Z",
+      "event_type": "health",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:50:53Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:51:03.960425Z",
+      "event_type": "heartbeat",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:51:03Z"
+    },
+    {
+      "collected_at": "2026-11-10T18:51:04.157064Z",
+      "event_type": "health",
+      "simulated": false,
+      "validation_status": "valid",
+      "device_timestamp": "2026-11-10T18:51:03Z"
+    }
+  ]
+}

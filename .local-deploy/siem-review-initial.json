@@ -1,0 +1,59 @@
+{
+  "sample_count": 26,
+  "sample_rule_counts": {
+    "110120": 22,
+    "110162": 1,
+    "110160": 1,
+    "110161": 2
+  },
+  "examples": [
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T09:53:51.114+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "action_completed"
+    },
+    {
+      "rule": "110161",
+      "timestamp": "2026-11-11T09:54:33.134+0000",
+      "location": "/iot/events.ndjson",
+      "event_type": "device_code_integrity_restored"
+    },
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T09:54:33.137+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "usb_recovery_verified"
+    },
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T09:59:01.348+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "approval_granted"
+    },
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T09:59:01.350+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "action_started"
+    },
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T09:59:01.350+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "action_completed"
+    },
+    {
+      "rule": "110161",
+      "timestamp": "2026-11-11T09:59:31.391+0000",
+      "location": "/iot/events.ndjson",
+      "event_type": "device_code_integrity_restored"
+    },
+    {
+      "rule": "110120",
+      "timestamp": "2026-11-11T10:09:56.023+0000",
+      "location": "/soar/audit.ndjson",
+      "event_type": "incident_closed"
+    }
+  ]
+}

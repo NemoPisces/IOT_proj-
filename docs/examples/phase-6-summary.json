@@ -1,0 +1,15 @@
+{
+  "evidence_since_utc": "2026-10-31T06:36:00Z",
+  "indexed_rule_ids": [
+    "110101",
+    "110104",
+    "110105",
+    "110107",
+    "110108",
+    "110110"
+  ],
+  "missing_rules": [],
+  "dashboard_http_status": 200,
+  "evidence_type": "live_producer_to_collector_to_wazuh_to_indexer",
+  "scope": "Availability via graceful OFFLINE; heartbeat timeout separately tested with logtest only"
+}

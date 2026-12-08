@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__CSRF_TOKEN__"><title>IoT Security Operations</title>
+<link rel="stylesheet" href="/console.css"><script src="/console.js" defer></script></head>
+<body data-page="defender">
+<header class="top">
+  <div class="brand"><h1>Defender · Điều tra sự cố</h1><p>Hành vi ghi nhận → kết quả → bước xử lý tiếp theo</p></div>
+  <nav class="main-nav" aria-label="Điều hướng chính"><a href="/">Tổng quan</a><a href="/defender" aria-current="page">Defender</a></nav>
+  <ul class="health" aria-label="Trạng thái thành phần">
+    <li id="h-wazuh" class="h unknown"><span class="dot"></span><b>Wazuh</b><small>Đang kết nối</small></li>
+    <li id="h-suricata" class="h unknown"><span class="dot"></span><b>Suricata</b><small>Đang kết nối</small></li>
+    <li id="h-esp32" class="h unknown"><span class="dot"></span><b>ESP32</b><small>Đang kết nối</small></li>
+  </ul>
+</header>
+
+<div id="banner" class="banner" role="status" aria-live="polite" hidden></div>
+
+<main>
+  <section class="selector card" aria-labelledby="sel-title">
+    <div class="sel-head"><h2 id="sel-title">Sự cố gần đây</h2><button id="refresh" class="ghost" type="button">Cập nhật</button></div>
+    <ul id="incidents" class="incidents"></ul>
+    <button id="more" class="ghost" type="button" hidden>Xem thêm</button>
+  </section>
+
+  <section class="card agent" aria-labelledby="agent-title">
+    <div class="card-head"><h2 id="agent-title">A. Phân tích sự cố (AI Security Agent)</h2><span id="agent-origin" class="tag"></span></div>
+    <p id="agent-title-incident" class="incident-line"></p>
+    <div id="agent-body" class="agent-body"></div>
+    <details class="more"><summary>Bằng chứng và điều cần kiểm tra thêm</summary><div id="evidence" class="evidence"></div></details>
+  </section>
+
+  <section class="card workflow" aria-labelledby="flow-title">
+    <div class="card-head"><h2 id="flow-title">B. SOAR Workflow</h2><span id="flow-result" class="tag"></span></div>
+    <p id="wf-summary" class="wf-summary"></p>
+    <ol id="wf-steps" class="wf-steps"></ol>
+    <div id="actions" class="actions"></div>
+    <details class="tech-log"><summary>Xem nhật ký kỹ thuật</summary>
+      <div class="tech-body">
+        <p id="case-meta" class="muted"></p>
+        <h4>Lệnh SOAR đã chạy hoặc sẽ chạy</h4><ol id="tech-commands" class="audit"></ol>
+        <h4>Nhật ký audit</h4><ol id="audit" class="audit"></ol>
+        <h4>Dữ liệu báo cáo và tiến trình</h4><pre id="json" class="json"></pre>
+        <nav class="tech-links"><a href="/physical01">Công cụ Defender nâng cao</a><a href="https://127.0.0.1:8443" target="_blank" rel="noopener">Mở Wazuh</a></nav>
+      </div>
+    </details>
+  </section>
+</main>
+
+<dialog id="decision" aria-labelledby="dec-title">
+  <form method="dialog" id="dec-form">
+    <h3 id="dec-title"></h3>
+    <p id="dec-text" class="muted"></p>
+    <label>Người vận hành<input id="dec-operator" maxlength="80" autocomplete="off" required></label>
+    <label id="dec-reason-wrap">Lý do (từ 5 ký tự)<textarea id="dec-reason" maxlength="300" rows="3"></textarea></label>
+    <label id="dec-ip-wrap" hidden><span id="dec-ip-label">IP nguồn cần chặn (IPv4)</span><input id="dec-ip" maxlength="15" autocomplete="off"></label>
+    <label class="check"><input id="dec-consent" type="checkbox"> Tôi đã xem bằng chứng và chịu trách nhiệm về quyết định này.</label>
+    <p id="dec-error" class="error" role="alert" hidden></p>
+    <div class="dec-buttons"><button id="dec-cancel" type="button" class="ghost">Hủy</button><button id="dec-submit" type="submit" class="primary" disabled>Xác nhận</button></div>
+  </form>
+</dialog>
+</body>
+</html>

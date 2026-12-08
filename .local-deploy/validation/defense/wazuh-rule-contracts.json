@@ -1,0 +1,86 @@
+[
+  {
+    "case": "gateway_replay_rejected",
+    "expected_rule": "110190",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "gateway_request_rejected",
+    "expected_rule": "110191",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "command_forward_enqueued",
+    "expected_rule": "110192",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "gateway_connected",
+    "expected_rule": "110193",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "gateway_forward_failed",
+    "expected_rule": "110194",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "pir_light_policy",
+    "expected_rule": "110200",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "light_auto_restored_verified",
+    "expected_rule": "110201",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "light_physical_recovery_operator_confirmed",
+    "expected_rule": "110202",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "light_hold_retest_verified",
+    "expected_rule": "110203",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "light_recovery_failed",
+    "expected_rule": "110204",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "light_recovery_approved",
+    "expected_rule": "110205",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "fixture_suppressed",
+    "expected_rule": "110195",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "spoofed_producer_not_replay",
+    "expected_rule": "110100",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  },
+  {
+    "case": "broker_acl_denial",
+    "expected_rule": "110101",
+    "passed": true,
+    "mode": "offline_logtest_not_live_ingestion"
+  }
+]

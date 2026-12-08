@@ -1,0 +1,1 @@
+# Tài liệu kịch bản 4 đã chuyển\n\nTên cũ của tệp này không còn đúng. Hướng dẫn hiện tại nằm tại [Kịch bản 4 — Chiếm phiên MQTT của ổ cắm ảo](kich-ban-4-mqtt-session-takeover.md).\n

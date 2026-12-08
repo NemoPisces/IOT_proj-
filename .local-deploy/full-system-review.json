@@ -1,0 +1,316 @@
+{
+  "status": "ready",
+  "checked_at": "2026-11-11T10:39:28.374110+00:00",
+  "siem": {
+    "window": "last_24_hours",
+    "all_wazuh_alerts": 254,
+    "project_alerts": 64,
+    "by_rule": {
+      "110108": 26,
+      "110120": 22,
+      "110105": 9,
+      "110101": 2,
+      "110161": 2,
+      "110110": 1,
+      "110160": 1,
+      "110162": 1
+    },
+    "tamper_findings": 1,
+    "recovery_records": 2,
+    "soar_audit_records": 22,
+    "ids_validation_markers": 1,
+    "recent_alerts": [
+      {
+        "timestamp": "2026-11-11T10:38:19.606+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "cdIwyqEBjbdlNcZUE3Uh"
+      },
+      {
+        "timestamp": "2026-11-11T10:37:23.562+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "cNIvyqEBjbdlNcZUFXUi"
+      },
+      {
+        "timestamp": "2026-11-11T10:37:15.557+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "b9IvyqEBjbdlNcZUFXUi"
+      },
+      {
+        "timestamp": "2026-11-11T10:36:53.537+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "btIuyqEBjbdlNcZUs3V9"
+      },
+      {
+        "timestamp": "2026-11-11T10:34:13.406+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "a9IsyqEBjbdlNcZULnX0"
+      },
+      {
+        "timestamp": "2026-11-11T10:32:13.329+0000",
+        "rule": "110110",
+        "description": "Suricata benign visibility marker; pipeline verification only",
+        "event_type": "alert",
+        "location": "/sensor/eve.json",
+        "document_id": "atIqyqEBjbdlNcZUbXWp"
+      },
+      {
+        "timestamp": "2026-11-11T10:31:39.297+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "adIpyqEBjbdlNcZU5HX2"
+      },
+      {
+        "timestamp": "2026-11-11T10:22:06.824+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "ZNIhyqEBjbdlNcZULnVq"
+      },
+      {
+        "timestamp": "2026-11-11T10:21:36.795+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "Y9IgyqEBjbdlNcZUpXWz"
+      },
+      {
+        "timestamp": "2026-11-11T10:21:26.788+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "YtIgyqEBjbdlNcZUinVW"
+      },
+      {
+        "timestamp": "2026-11-11T10:21:14.759+0000",
+        "rule": "110108",
+        "description": "SC04 Device reports OFFLINE; not proof of attack",
+        "event_type": "availability",
+        "location": "/iot/events.ndjson",
+        "document_id": "YdIgyqEBjbdlNcZUT3W_"
+      },
+      {
+        "timestamp": "2026-11-11T10:20:20.730+0000",
+        "rule": "110105",
+        "description": "IoT device reporting recovered",
+        "event_type": "device_recovered",
+        "location": "/iot/events.ndjson",
+        "document_id": "YNIfyqEBjbdlNcZUeHXn"
+      }
+    ],
+    "source": "TLS-verified Wazuh Indexer aggregation; audit/validation/recovery are not attack counts"
+  },
+  "suricata": {
+    "running": true,
+    "window_start_utc": "2026-11-11T10:31:30.82569041Z",
+    "stats_at": "2026-11-11T10:39:21.140104+0000",
+    "kernel_packets": 2009,
+    "kernel_drops": 0,
+    "decoded_packets": 2009,
+    "eve_counts": {
+      "tls": 8,
+      "flow": 9,
+      "alert": 1
+    },
+    "signature_counts": {
+      "1000001": 1
+    },
+    "latest_alerts": [
+      {
+        "timestamp": "2026-11-11T10:32:12.741671+0000",
+        "sid": 1000001,
+        "signature": "LAB ONLY Phase 5 visibility marker",
+        "classification": "visibility_validation_only"
+      }
+    ],
+    "eve_read_limit_bytes": 4194304,
+    "eve_counts_complete": true,
+    "tls_payload_decrypted": false,
+    "usb_tampering_detection": false,
+    "role": "passive_network_ids_not_inline_blocker"
+  },
+  "soar": {
+    "status_counts": {
+      "awaiting_approval": 8,
+      "closed": 4,
+      "review_required": 22
+    },
+    "recent_audit": [
+      {
+        "timestamp": "2026-11-11T10:09:55.016958+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "incident_closed",
+        "details": {}
+      },
+      {
+        "timestamp": "2026-11-11T09:58:59.794010+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_completed",
+        "details": {
+          "action": "restore",
+          "target": "esp32-s3-01",
+          "verification": "policy_hash_only_requires_mqtt_probe",
+          "status": "restored_pending_verification"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:58:59.335216+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_started",
+        "details": {
+          "action": "restore",
+          "target": "esp32-s3-01",
+          "before_sha256": "503ad99211be6f3653313a4853232456380c93f1bbb93b888149f68bdbb0919e",
+          "after_sha256": "835214f8e55b636bd27ca63a944484219fcc4df1ab51578035641b1c182291b9"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:58:59.163496+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "approval_granted",
+        "details": {
+          "action": "restore",
+          "target": "esp32-s3-01"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:54:32.324637+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "usb_recovery_verified",
+        "details": {
+          "verification": "host_readback_sha256"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:53:13.564216+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_completed",
+        "details": {
+          "action": "restrict",
+          "target": "esp32-s3-01",
+          "verification": "policy_hash_only_requires_mqtt_probe",
+          "status": "contained_pending_verification"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:53:12.818452+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_started",
+        "details": {
+          "action": "restrict",
+          "target": "esp32-s3-01",
+          "before_sha256": "835214f8e55b636bd27ca63a944484219fcc4df1ab51578035641b1c182291b9",
+          "after_sha256": "503ad99211be6f3653313a4853232456380c93f1bbb93b888149f68bdbb0919e"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:53:12.575381+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "approval_granted",
+        "details": {
+          "action": "restrict",
+          "target": "esp32-s3-01"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:50:15.220057+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_dry_run",
+        "details": {
+          "action": "restrict",
+          "target": "esp32-s3-01",
+          "before_sha256": "835214f8e55b636bd27ca63a944484219fcc4df1ab51578035641b1c182291b9",
+          "after_sha256": "503ad99211be6f3653313a4853232456380c93f1bbb93b888149f68bdbb0919e"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:50:14.990709+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "action_proposed",
+        "details": {
+          "action": "restrict_lab_identity",
+          "target": "esp32-s3-01"
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:50:14.990673+00:00",
+        "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+        "event_type": "incident_created",
+        "details": {}
+      },
+      {
+        "timestamp": "2026-11-11T09:50:14.986929+00:00",
+        "incident": "fb906bc444ea4af1ba76106511b918fd",
+        "event_type": "analyst_review_required",
+        "details": {
+          "action": "investigate",
+          "target": null
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:50:14.986392+00:00",
+        "incident": "fb906bc444ea4af1ba76106511b918fd",
+        "event_type": "incident_created",
+        "details": {}
+      },
+      {
+        "timestamp": "2026-11-11T09:45:47.260634+00:00",
+        "incident": "aea40ff02f084abf99d58d1fa04df61e",
+        "event_type": "analyst_review_required",
+        "details": {
+          "action": "investigate",
+          "target": null
+        }
+      },
+      {
+        "timestamp": "2026-11-11T09:45:47.260600+00:00",
+        "incident": "aea40ff02f084abf99d58d1fa04df61e",
+        "event_type": "incident_created",
+        "details": {}
+      },
+      {
+        "timestamp": "2026-11-11T09:45:47.258761+00:00",
+        "incident": "2370cb89adb040e8a37e08b5c5d613f9",
+        "event_type": "analyst_review_required",
+        "details": {
+          "action": "investigate",
+          "target": null
+        }
+      }
+    ],
+    "policy": {
+      "incident": "0876b04d8f5e4bf7a836941d9a55ed5b",
+      "status": "closed",
+      "current_sha256": "835214f8e55b636bd27ca63a944484219fcc4df1ab51578035641b1c182291b9",
+      "before_sha256": "835214f8e55b636bd27ca63a944484219fcc4df1ab51578035641b1c182291b9",
+      "contained_sha256": "503ad99211be6f3653313a4853232456380c93f1bbb93b888149f68bdbb0919e",
+      "matches_pre_containment": true,
+      "matches_contained": false,
+      "same_broker_container": true
+    }
+  },
+  "api_response_ms": [
+    45.9,
+    1.9,
+    2.0
+  ]
+}

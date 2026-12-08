@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__CSRF_TOKEN__"><title>Hybrid IoT · Phòng trình diễn SC01</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div><p class="eyebrow">HYBRID IoT SECURITY · LOCAL LAB</p><h1>Quan sát một sự cố, từ đầu đến cuối.</h1>
+<p class="subtitle">SC01 · Ghost in the Wire — Truy cập MQTT ngoài quyền</p></div>
+<a href="https://localhost:8443" target="_blank" rel="noopener">Mở Wazuh ↗</a></header>
+<main>
+<section class="toolbar panel" aria-label="Điều khiển bài trình diễn">
+<div><label for="scenario">Kịch bản</label><select id="scenario"><option>SC01 · Ghost in the Wire</option>
+<option disabled>SC02 · Network Redirection — NOT_READY</option><option disabled>SC03 · Lazy Botnet — NOT_READY</option>
+<option disabled>SC04 · Gateway Pivot — NOT_READY</option><option disabled>SC05 · Covert Communication — NOT_READY</option></select></div>
+<div><label for="backend">Phân tích</label><select id="backend"><option value="auto">Ollama local / fallback</option><option value="fallback">Rule-based fallback</option></select></div>
+<button id="check">1. Kiểm tra hệ thống</button><button id="start" class="primary" disabled>2. Bắt đầu lần chạy mới</button>
+<button id="stop" class="quiet" disabled>Dừng mô phỏng</button>
+</section>
+<div id="message" role="status" aria-live="polite">Chưa chạy mô phỏng. Kiểm tra hệ thống để bắt đầu.</div>
+<section id="health" class="health" aria-label="Điều kiện sẵn sàng"></section>
+<div class="workspace">
+<section class="panel journey"><div class="section-heading"><div><p class="eyebrow">LUỒNG XỬ LÝ</p><h2>Chuyện gì đang diễn ra?</h2></div><span id="run-state" class="badge neutral">CHƯA CHẠY</span></div>
+<div id="mode" class="notice">Chỉ dùng plug-01 mô phỏng. Không gửi lệnh tới quạt ESP32.</div>
+<div id="flow"></div>
+<div id="gate-box" class="gate" hidden><p id="gate-description"></p><button id="advance" class="primary">Tiếp tục</button></div>
+<div class="approval"><h3>Quyết định của người vận hành</h3>
+<p>AI chỉ đề xuất. Chặn tạm duy nhất <code>lab-denied-test</code>, kiểm chứng client hợp lệ rồi khôi phục ngay ACL gốc.</p>
+<button id="approve" class="primary" disabled>Phê duyệt chặn tạm & khôi phục</button>
+<p id="approval-help" class="muted">Nút chỉ mở khi phân tích hoàn tất và incident chờ phê duyệt.</p></div>
+</section>
+<section class="panel evidence"><div class="section-heading"><div><p class="eyebrow">BẰNG CHỨNG QUAN SÁT</p><h2>Yêu cầu → quyết định → kết quả</h2></div><span id="result" class="badge neutral">NOT_RUN</span></div>
+<div class="wire"><div><span class="wire-label">CLIENT TEST</span><strong>lab-denied-test</strong></div><span class="arrow">→</span>
+<div><span class="wire-label">BROKER MQTT</span><strong id="broker-decision">Chưa có kết quả</strong></div><span class="arrow">→</span>
+<div><span class="wire-label">THIẾT BỊ MÔ PHỎNG</span><strong>plug-01</strong></div></div>
+<p class="muted topic">Topic mục tiêu: <code>lab/devices/plug-01/commands</code> · OFF</p>
+<div class="tabs" role="tablist" aria-label="Nguồn bằng chứng">
+<button data-tab="device" class="selected" role="tab" aria-selected="true">Thiết bị & MQTT</button>
+<button data-tab="wazuh" role="tab" aria-selected="false">Cảnh báo Wazuh</button>
+<button data-tab="ai" role="tab" aria-selected="false">Phân tích AI</button>
+<button data-tab="response" role="tab" aria-selected="false">Chặn & phục hồi</button></div>
+<div id="evidence-content" aria-live="polite"></div>
+</section>
+</div>
+<section class="panel timeline"><div class="section-heading"><div><p class="eyebrow">DẤU VẾT CỦA LẦN CHẠY</p><h2>Dòng thời gian thực tế</h2></div>
+<a id="download" class="button disabled" aria-disabled="true">Xuất bằng chứng ZIP</a></div>
+<div class="history-bar"><label for="history">Xem lần chạy đã lưu:</label><select id="history"><option value="">Chọn lịch sử…</option></select><span id="run-id" class="muted">Chưa chọn run</span></div>
+<div id="timeline" class="timeline-list"><p class="muted">Các sự kiện sẽ xuất hiện khi chúng thực sự được ghi nhận.</p></div>
+</section>
+<footer>Giao diện đọc trạng thái và bằng chứng từ runner hiện hữu. Không tạo alert giả. SC01 dùng log Broker/Collector; chưa xác nhận IDS live hoặc TLS LAN cho lần chạy này.</footer>
+</main>
+<dialog id="consent-dialog"><form method="dialog"><p class="eyebrow">PHÊ DUYỆT PHẢN ỨNG</p><h2>Bạn cho phép thao tác nào?</h2>
+<p>Tạm chặn duy nhất tài khoản lab <strong>lab-denied-test</strong> trên Broker chung, kiểm tra quyền và khôi phục ngay ACL ban đầu.</p>
+<p>Không đổi quyền tài khoản thiết bị. Không gửi lệnh điều khiển quạt ESP32.</p>
+<label for="operator">Tên người phê duyệt</label><input id="operator" maxlength="80" placeholder="Ví dụ: demo-analyst" autocomplete="off">
+<label class="consent"><input id="consent" type="checkbox">Tôi phê duyệt cả chặn tạm và khôi phục ngay cho đúng lần chạy đang chọn.</label>
+<div class="dialog-actions"><button value="cancel">Hủy</button><button id="confirm" type="button" class="primary" disabled>Phê duyệt & thực hiện</button></div>
+</form></dialog>
+</body></html>

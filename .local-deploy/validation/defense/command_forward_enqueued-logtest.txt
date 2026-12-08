@@ -1,0 +1,32 @@
+
+
+Starting wazuh-logtest v4.14.9
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"schema_version": 1, "source": "command_gateway", "identity_basis": "mqtt_acl_request_topic", "device_id": "esp32-s3-01", "event_id": "offline-contract-only", "correlation_id": "offline-contract", "collected_at": "2026-11-12T09:51:44.287826+00:00", "event_type": "command_forward_enqueued", "payload": {"actor_id": "node-red", "reason": null}}
+'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	collected_at: '2026-11-12T09:51:44.287826+00:00'
+	correlation_id: 'offline-contract'
+	device_id: 'esp32-s3-01'
+	event_id: 'offline-contract-only'
+	event_type: 'command_forward_enqueued'
+	identity_basis: 'mqtt_acl_request_topic'
+	payload.actor_id: 'node-red'
+	payload.reason: 'null'
+	schema_version: '1'
+	source: 'command_gateway'
+
+**Phase 3: Completed filtering (rules).
+	id: '110192'
+	level: '3'
+	description: '[GATEWAY][QUEUED] Command enqueued; device execution requires separate evidence'
+	groups: '['hybrid_iot', 'iot_command_telemetry', 'gateway_telemetry']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+
+Unit test OK

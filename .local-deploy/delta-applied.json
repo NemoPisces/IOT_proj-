@@ -1,0 +1,32 @@
+{
+  "source": "C:\\Users\\ASUS\\Downloads\\hybrid-iot-security-DELTA",
+  "backup": "D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\backups\\before-delta-20261111-013139",
+  "files": [
+    {
+      "file": "ai-agent/ai_agent/analysis.py",
+      "sha256": "2cde1df8dac44bf8a09012154077a2e5ddeda5444e294c6636bdddb80b4c81a8"
+    },
+    {
+      "file": "scenario-runner/demo/physical01.js",
+      "sha256": "198e8f9cf632b6bb0aa416da2c544a34424fee232642c71dead2b2fa56f59b4f"
+    },
+    {
+      "file": "scenario-runner/demo/server.py",
+      "sha256": "bebc12118f7f4c067d450b4bb06a525a875b1e237a888fb402bb0bdabc738a68"
+    },
+    {
+      "file": "detections/wazuh/hybrid_iot_rules.xml",
+      "sha256": "46f9ed840efaed2d7a6bb656eab2d72ca37d61309ef9e4673ddc07a25bb6027c"
+    },
+    {
+      "file": "esp32/arm_now.py",
+      "sha256": "ee3c6fd7c9fbbb4e480abdfe5a8b542d7c8b7e7e0c734aa4e7114e1c68fd933c"
+    },
+    {
+      "file": "tests/test_gateway_escalation.py",
+      "sha256": "08e4263c6a85aafaae43269a977a0f4db73536f78e051828a230ff799b7ce7cd"
+    }
+  ],
+  "config_unchanged": true,
+  "board_uploaded": false
+}

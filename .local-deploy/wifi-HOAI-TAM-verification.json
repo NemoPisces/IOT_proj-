@@ -1,0 +1,50 @@
+{
+  "network": {
+    "gateway": "192.168.1.1",
+    "device_ip": "192.168.1.35",
+    "broker_ip": "192.168.1.21",
+    "wifi": "HOAI TAM"
+  },
+  "device_http": 200,
+  "device_status": {
+    "state_basis": "gpio_output_not_physical_feedback",
+    "pir_warmup": false,
+    "gesture": "NONE",
+    "fans": [
+      false,
+      false
+    ],
+    "motion": false,
+    "light": false,
+    "selected": 1,
+    "light_mode": "auto",
+    "sensor": false
+  },
+  "broker_tls": "TLSv1.3",
+  "recent_board_events": [
+    {
+      "collected_at": "2026-11-11T09:31:56.132109Z",
+      "event_type": "heartbeat",
+      "simulated": false,
+      "validation_status": "valid"
+    },
+    {
+      "collected_at": "2026-11-11T09:31:56.254499Z",
+      "event_type": "health",
+      "simulated": false,
+      "validation_status": "valid"
+    },
+    {
+      "collected_at": "2026-11-11T09:31:58.330202Z",
+      "event_type": "light_control",
+      "simulated": false,
+      "validation_status": "valid"
+    },
+    {
+      "collected_at": "2026-11-11T09:31:58.427357Z",
+      "event_type": "state",
+      "simulated": false,
+      "validation_status": "valid"
+    }
+  ]
+}

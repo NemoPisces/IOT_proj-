@@ -1,0 +1,71 @@
+{
+  "scope": "benign IDS visibility, NOT attack detection",
+  "published_at": "2026-11-11T10:32:12Z",
+  "mqtt_puback_reason": 16,
+  "puback_meaning": "No matching subscribers: accepted, not authorization failure",
+  "suricata_signature_id": 1000001,
+  "wazuh_hits": [
+    {
+      "_index": "wazuh-alerts-4.x-2026.11.11",
+      "_id": "atIqyqEBjbdlNcZUbXWp",
+      "_score": 0.0,
+      "_source": {
+        "agent": {
+          "name": "wazuh.manager",
+          "id": "000"
+        },
+        "manager": {
+          "name": "wazuh.manager"
+        },
+        "data": {
+          "tx_id": "1",
+          "app_proto": "mqtt",
+          "ip_v": "4",
+          "in_iface": "eth0",
+          "src_ip": "172.18.0.2",
+          "src_port": "57707",
+          "community_id": "1:B09rEPBBGpcOwuEQGZMu/jukg+Q=",
+          "event_type": "alert",
+          "alert": {
+            "severity": "3",
+            "signature_id": "1000001",
+            "rev": "1",
+            "gid": "1",
+            "signature": "LAB ONLY Phase 5 visibility marker",
+            "action": "allowed"
+          },
+          "flow_id": "1309406825170842.000000",
+          "dest_ip": "172.18.0.4",
+          "proto": "TCP",
+          "dest_port": "1883",
+          "pkt_src": "wire/pcap",
+          "timestamp": "2026-11-11T10:32:12.741671+0000",
+          "direction": "to_server"
+        },
+        "rule": {
+          "firedtimes": 1,
+          "mail": false,
+          "level": 3,
+          "description": "Suricata benign visibility marker; pipeline verification only",
+          "groups": [
+            "hybrid_iot",
+            "suricata",
+            "lab_validation"
+          ],
+          "id": "110110"
+        },
+        "decoder": {
+          "name": "json"
+        },
+        "full_log": "{\"timestamp\":\"2026-11-11T10:32:12.741671+0000\",\"flow_id\":1309406825170842,\"in_iface\":\"eth0\",\"event_type\":\"alert\",\"src_ip\":\"172.18.0.2\",\"src_port\":57707,\"dest_ip\":\"172.18.0.4\",\"dest_port\":1883,\"proto\":\"TCP\",\"ip_v\":4,\"pkt_src\":\"wire/pcap\",\"community_id\":\"1:B09rEPBBGpcOwuEQGZMu/jukg+Q=\",\"tx_id\":1,\"alert\":{\"action\":\"allowed\",\"gid\":1,\"signature_id\":1000001,\"rev\":1,\"signature\":\"LAB ONLY Phase 5 visibility marker\",\"category\":\"\",\"severity\":3},\"app_proto\":\"mqtt\",\"direction\":\"to_server\"}",
+        "input": {
+          "type": "log"
+        },
+        "@timestamp": "2026-11-11T10:32:13.329Z",
+        "location": "/sensor/eve.json",
+        "id": "1794393133.75732",
+        "timestamp": "2026-11-11T10:32:13.329+0000"
+      }
+    }
+  ]
+}

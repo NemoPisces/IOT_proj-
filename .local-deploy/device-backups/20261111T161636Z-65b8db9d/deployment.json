@@ -1,0 +1,17 @@
+{
+  "status": "reset_requested",
+  "port": "COM7",
+  "file_count": 7,
+  "backup": "D:\\Downloadgg\\hybrid-iot-security-FULL\\hybrid-iot-security\\.local-deploy\\device-backups\\20261111T161636Z-65b8db9d",
+  "uploaded": true,
+  "original_sha256": {
+    "ca.der": "939b8e8bd0ac412c125b996c61881e8f47f185857c421525df350fb3b2e0bceb",
+    "command_policy.py": "ebf56f24111e7ea9642c4d0977b66df519224500b2775c56cf37cca86b66c16b",
+    "config.py": "edd4dfe73e1430fc8162637c12e6b2403be7b6cd1f9f52040a9285c4a55a5acd",
+    "main.py": "b08837c1ed527b9082ebba7f461e1e4ef0b309af3e747aa62df3e95d14e626fa",
+    "mqtt_as/__init__.py": "003caf633d1d34f5dc01c960ab33306e2f5ce0f160cdd845d793ccda15d28993",
+    "mqtt_bridge.py": "9ddb2a415ec5e8b4cf80fb867f673a4a79e4763f022db82ecb17bc8aa32fe48c",
+    "web_ui.py": "fb6c6f967d0419459d5d0c7f84673827b610d1df52d57b2ca0f925d4f96fb928"
+  },
+  "remote_staging": "/deploy_a076f6956196"
+}

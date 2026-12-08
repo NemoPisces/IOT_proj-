@@ -1,0 +1,11 @@
+{
+  "gateway": "10.217.38.12",
+  "device_ip": null,
+  "device_ip_status": "pending_board_reconnect",
+  "broker_ip": "10.217.38.2",
+  "wifi": "Quangdeptrai",
+  "mqtt_port": 8883,
+  "kali_broker_ip": "10.217.38.2",
+  "tls_verified_from_windows": true,
+  "board_upload": "not_performed_thonny_access_denied"
+}

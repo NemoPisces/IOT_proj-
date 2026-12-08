@@ -1,0 +1,42 @@
+{
+  "took": 1,
+  "timed_out": false,
+  "_shards": {
+    "total": 9,
+    "successful": 9,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 20,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "rules": {
+      "doc_count_error_upper_bound": 0,
+      "sum_other_doc_count": 0,
+      "buckets": [
+        {
+          "key": "110101",
+          "doc_count": 12
+        },
+        {
+          "key": "110190",
+          "doc_count": 4
+        },
+        {
+          "key": "110170",
+          "doc_count": 3
+        },
+        {
+          "key": "110200",
+          "doc_count": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,220 @@
+[
+ {
+  "incident": "fe20db96",
+  "file": "0261113T035954959276Z.json",
+  "backend": "ollama_agent",
+  "fallback": null,
+  "detail": null,
+  "total_s": 8.972,
+  "revisions": [],
+  "tool_ms": [
+   [
+    "get_incident",
+    0
+   ],
+   [
+    "get_live_commands",
+    868
+   ]
+  ],
+  "calls": [
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 1.555,
+    "input_characters": 4765,
+    "prompt_eval_count": 959,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.75,
+    "eval_duration": 0.37
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 0.872,
+    "input_characters": 6049,
+    "prompt_eval_count": 1448,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.41,
+    "eval_duration": 0.37
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 0.837,
+    "input_characters": 6533,
+    "prompt_eval_count": 1580,
+    "eval_count": 10,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.5,
+    "eval_duration": 0.29
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 4.804,
+    "input_characters": 6160,
+    "prompt_eval_count": 1557,
+    "eval_count": 140,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.65,
+    "eval_duration": 3.59
+   }
+  ]
+ },
+ {
+  "incident": "1a1753cb",
+  "file": "0261113T040010486520Z.json",
+  "backend": "ollama_agent",
+  "fallback": null,
+  "detail": null,
+  "total_s": 14.741,
+  "revisions": [
+   "unproven_benign_intent"
+  ],
+  "tool_ms": [
+   [
+    "get_incident",
+    0
+   ],
+   [
+    "get_live_commands",
+    720
+   ]
+  ],
+  "calls": [
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 1.058,
+    "input_characters": 4637,
+    "prompt_eval_count": 932,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.11,
+    "eval_duration": 0.31
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 0.855,
+    "input_characters": 6162,
+    "prompt_eval_count": 1514,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.46,
+    "eval_duration": 0.36
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 1.511,
+    "input_characters": 8368,
+    "prompt_eval_count": 2557,
+    "eval_count": 10,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 1.17,
+    "eval_duration": 0.29
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 6.025,
+    "input_characters": 8004,
+    "prompt_eval_count": 2539,
+    "eval_count": 150,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 1.32,
+    "eval_duration": 3.95
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 4.515,
+    "input_characters": 8139,
+    "prompt_eval_count": 2569,
+    "eval_count": 162,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.17,
+    "eval_duration": 4.3
+   }
+  ]
+ },
+ {
+  "incident": "4fc988e1",
+  "file": "0261113T040048149826Z.json",
+  "backend": "deterministic_fallback",
+  "fallback": "local_model_output_or_tool_validation_failed",
+  "detail": "sensor_command_confusion",
+  "total_s": 36.986,
+  "revisions": [
+   "sensor_command_confusion",
+   "sensor_command_confusion"
+  ],
+  "tool_ms": [
+   [
+    "get_incident",
+    0
+   ],
+   [
+    "get_live_commands",
+    706
+   ]
+  ],
+  "calls": [
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 1.225,
+    "input_characters": 4637,
+    "prompt_eval_count": 931,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.11,
+    "eval_duration": 0.32
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 0.959,
+    "input_characters": 7130,
+    "prompt_eval_count": 1702,
+    "eval_count": 12,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.59,
+    "eval_duration": 0.33
+   },
+   {
+    "stage": "tool_selection",
+    "wall_seconds": 1.884,
+    "input_characters": 9797,
+    "prompt_eval_count": 2997,
+    "eval_count": 10,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 1.54,
+    "eval_duration": 0.29
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 21.001,
+    "input_characters": 9532,
+    "prompt_eval_count": 2996,
+    "eval_count": 196,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 14.88,
+    "eval_duration": 5.19
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 5.503,
+    "input_characters": 9707,
+    "prompt_eval_count": 3030,
+    "eval_count": 196,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.16,
+    "eval_duration": 5.28
+   },
+   {
+    "stage": "assessment",
+    "wall_seconds": 5.687,
+    "input_characters": 9886,
+    "prompt_eval_count": 3065,
+    "eval_count": 194,
+    "load_duration": 0.0,
+    "prompt_eval_duration": 0.18,
+    "eval_duration": 5.46
+   }
+  ]
+ }
+]

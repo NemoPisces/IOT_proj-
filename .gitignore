@@ -1,0 +1,41 @@
+# Local secrets and runtime artifacts
+.env
+.env.*
+!.env.example
+!*.env.example
+**/config.local.py
+esp32/config.py
+esp32/ca.der
+esp32/vendor-review/
+secrets/
+**/secrets/
+*.key
+*.pem
+*.p12
+**/password_file
+**/mosquitto.passwd
+**/flows_cred.json
+.venv/
+infrastructure/wazuh/upstream/
+infrastructure/wazuh/local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+runtime/
+data/
+logs/
+evidence/local/
+*.pcap
+*.pcapng
+*.log
+
+# Internal document render QA
+docs/document-build/render*/
+
+# Machine-local deployment state and private backups
+.local-deploy/
+
+/deployment/thonny/config.py
+/deployment/thonny/MANIFEST.json

@@ -1,0 +1,11 @@
+{
+  "kind": "synthetic_offline_test_fixture",
+  "live_attack": false,
+  "normal_expected": [],
+  "syn_burst_expected": [
+    2000001
+  ],
+  "plaintext_command_expected": [
+    2000002
+  ]
+}

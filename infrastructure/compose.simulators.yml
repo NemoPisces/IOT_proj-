@@ -1,0 +1,56 @@
+x-simulator: &simulator
+  image: hybrid-iot-simulator:phase2
+  build:
+    context: ../virtual-devices
+  restart: unless-stopped
+  depends_on:
+    mosquitto:
+      condition: service_healthy
+  networks: [iot_net]
+  environment:
+    MQTT_HOST: mosquitto
+    MQTT_PORT: "1883"
+    MQTT_PASSWORD_FILE: /run/secrets/mqtt_password
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+  read_only: true
+  tmpfs: [/tmp]
+  mem_limit: 96m
+  cpus: 0.25
+  stop_grace_period: 10s
+  logging:
+    driver: local
+    options:
+      max-size: "3m"
+      max-file: "3"
+services:
+  temperature:
+    <<: *simulator
+    command: ["--config", "/app/temperature/config.json"]
+    volumes:
+      - ./secrets/devices/temperature-01:/run/secrets/mqtt_password:ro
+      - ../virtual-devices/temperature/config.json:/app/temperature/config.json:ro
+  smart-door:
+    <<: *simulator
+    command: ["--config", "/app/smart-door/config.json"]
+    volumes:
+      - ./secrets/devices/door-01:/run/secrets/mqtt_password:ro
+      - ../virtual-devices/smart-door/config.json:/app/smart-door/config.json:ro
+  motion:
+    <<: *simulator
+    command: ["--config", "/app/motion/config.json"]
+    volumes:
+      - ./secrets/devices/motion-01:/run/secrets/mqtt_password:ro
+      - ../virtual-devices/motion/config.json:/app/motion/config.json:ro
+  smart-plug:
+    <<: *simulator
+    command: ["--config", "/app/smart-plug/config.json"]
+    volumes:
+      - ./secrets/devices/plug-01:/run/secrets/mqtt_password:ro
+      - ../virtual-devices/smart-plug/config.json:/app/smart-plug/config.json:ro
+  smoke:
+    <<: *simulator
+    command: ["--config", "/app/smoke/config.json"]
+    volumes:
+      - ./secrets/devices/smoke-01:/run/secrets/mqtt_password:ro
+      - ../virtual-devices/smoke/config.json:/app/smoke/config.json:ro

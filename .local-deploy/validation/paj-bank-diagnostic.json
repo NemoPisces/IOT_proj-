@@ -1,0 +1,18 @@
+{
+  "method": "observed_Thonny_REPL_read_on_real_board",
+  "i2c_bus": 0,
+  "sda": 8,
+  "scl": 9,
+  "scan": [
+    "0x73"
+  ],
+  "id_before_bank_select": [
+    "0x1e",
+    "0x1e"
+  ],
+  "id_after_bank0": [
+    "0x20",
+    "0x76"
+  ],
+  "actuator_commands_sent": false
+}

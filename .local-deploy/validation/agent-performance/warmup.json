@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-11-13T03:38:11.670202+00:00",
+  "model": "qwen3:4b",
+  "ready": true,
+  "warmup_seconds": 63.606,
+  "gpu_bytes": 3116535644,
+  "total_model_runtime_bytes": 3116535644,
+  "no_incident_or_response_created": true
+}
